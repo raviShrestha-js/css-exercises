@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Transfer | Harbourline Transfers</title>
+  <meta name="description" content="Book your Sydney Airport or cruise terminal transfer online. See your fixed price instantly.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Book your transfer</h1>
+        <p>Your price updates as you go. Nothing is charged until we confirm your booking.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <!--
+          This form is sent with Netlify Forms (free). Bookings arrive in your Netlify
+          dashboard and by email. Using Formspree instead? Change the <form> line to:
+          <form id="booking-form" action="https://formspree.io/f/YOUR_ID" method="POST">
+        -->
+        <form id="booking-form" name="booking" method="POST" action="thank-you.html"
+              data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="booking">
+          <p class="is-hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+
+          <!-- Filled in by the calculator so you see the price in your email -->
+          <input type="hidden" name="vehicle" id="h-vehicle">
+          <input type="hidden" name="price_zone" id="h-zone">
+          <input type="hidden" name="quoted_total_aud" id="h-total">
+          <input type="hidden" name="price_breakdown" id="h-breakdown">
+
+          <div class="booking-layout">
+            <div>
+              <!-- STEP 1: TRIP -->
+              <div class="booking-step">
+                <h2><span class="step-num">1</span> Your trip</h2>
+
+                <fieldset class="field" style="margin-bottom:1rem">
+                  <legend>Journey</legend>
+                  <div class="radio-row">
+                    <label class="radio-pill"><input type="radio" name="journey" value="one-way" checked><span>One way</span></label>
+                    <label class="radio-pill"><input type="radio" name="journey" value="return"><span>Return trip</span></label>
+                  </div>
+                </fieldset>
+
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="pickup">Pickup from</label>
+                    <select id="pickup" name="pickup_location" required></select>
+                  </div>
+                  <div class="field">
+                    <label for="dropoff">Drop-off at</label>
+                    <select id="dropoff" name="dropoff_location" required></select>
+                  </div>
+
+                  <div class="form-grid full is-hidden" id="pickup-address-wrap">
+                    <div class="field">
+                      <label for="pickup-address">Pickup street address</label>
+                      <input type="text" id="pickup-address" name="pickup_address" placeholder="e.g. 12 Smith St" autocomplete="street-address">
+                    </div>
+                    <div class="field">
+                      <label for="pickup-suburb">Pickup suburb</label>
+                      <input type="text" id="pickup-suburb" name="pickup_suburb" list="suburb-list" placeholder="e.g. Campbelltown" autocomplete="off">
+                    </div>
+                  </div>
+
+                  <div class="form-grid full is-hidden" id="dropoff-address-wrap">
+                    <div class="field">
+                      <label for="dropoff-address">Drop-off street address</label>
+                      <input type="text" id="dropoff-address" name="dropoff_address" placeholder="e.g. 12 Smith St or hotel name" autocomplete="street-address">
+                    </div>
+                    <div class="field">
+                      <label for="dropoff-suburb">Drop-off suburb</label>
+                      <input type="text" id="dropoff-suburb" name="dropoff_suburb" list="suburb-list" placeholder="e.g. Newcastle" autocomplete="off">
+                    </div>
+                  </div>
+
+                  <p class="alert alert--warn full is-hidden" id="route-warning" role="alert"></p>
+
+                  <div class="field">
+                    <label for="date">Pickup date</label>
+                    <input type="date" id="date" name="pickup_date" required>
+                  </div>
+                  <div class="field">
+                    <label for="time">Pickup time</label>
+                    <input type="time" id="time" name="pickup_time" required>
+                    <p class="hint">For airport pickups, use your flight's landing time.</p>
+                  </div>
+
+                  <div class="field full">
+                    <label for="flight" id="flight-label">Flight number</label>
+                    <input type="text" id="flight" name="flight_or_ship" placeholder="e.g. QF1">
+                    <p class="hint">We use this to track delays, so you're never charged for waiting.</p>
+                  </div>
+
+                  <div class="form-grid full is-hidden" id="return-fields">
+                    <div class="field">
+                      <label for="return-date">Return date</label>
+                      <input type="date" id="return-date" name="return_date">
+                    </div>
+                    <div class="field">
+                      <label for="return-time">Return pickup time</label>
+                      <input type="time" id="return-time" name="return_time">
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label for="passengers">Passengers</label>
+                    <input type="number" id="passengers" name="passengers" min="1" max="20" value="2" required>
+                  </div>
+                  <div class="field">
+                    <label for="bags">Large bags / suitcases</label>
+                    <input type="number" id="bags" name="bags" min="0" max="20" value="2">
+                  </div>
+                </div>
+                <datalist id="suburb-list"></datalist>
+              </div>
+
+              <!-- STEP 2: VEHICLE -->
+              <div class="booking-step">
+                <h2><span class="step-num">2</span> Choose your vehicle</h2>
+                <div class="vehicle-options" id="vehicle-options"></div>
+              </div>
+
+              <!-- STEP 3: EXTRAS -->
+              <div class="booking-step">
+                <h2><span class="step-num">3</span> Extras</h2>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="baby-seats">Baby seats (0–4 yrs) · <span data-extra="babySeat"></span> each</label>
+                    <input type="number" id="baby-seats" name="baby_seats" min="0" max="4" value="0">
+                  </div>
+                  <div class="field">
+                    <label for="booster-seats">Booster seats (4–8 yrs) · <span data-extra="boosterSeat"></span> each</label>
+                    <input type="number" id="booster-seats" name="booster_seats" min="0" max="4" value="0">
+                  </div>
+                  <div class="field">
+                    <label for="extra-stops">Extra stops on the way · <span data-extra="extraStop"></span> each</label>
+                    <input type="number" id="extra-stops" name="extra_stops" min="0" max="3" value="0">
+                  </div>
+                  <div class="field" id="meet-greet-wrap">
+                    <span class="visually-hidden">Meet and greet</span>
+                    <label class="checkbox" style="margin-top:1.8rem">
+                      <input type="checkbox" id="meet-greet" name="meet_and_greet" value="yes">
+                      Meet & greet inside with name sign (<span data-extra="meetGreet"></span>)
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 4: DETAILS -->
+              <div class="booking-step">
+                <h2><span class="step-num">4</span> Your details</h2>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" required autocomplete="name">
+                  </div>
+                  <div class="field">
+                    <label for="phone">Mobile number</label>
+                    <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="04xx xxx xxx or +country code">
+                  </div>
+                  <div class="field full">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required autocomplete="email">
+                  </div>
+                  <div class="field full">
+                    <label for="notes">Notes for the driver (optional)</label>
+                    <textarea id="notes" name="notes" placeholder="e.g. extra luggage, wheelchair, gate code"></textarea>
+                  </div>
+
+                  <fieldset class="field full">
+                    <legend>How would you like to pay?</legend>
+                    <div class="radio-row">
+                      <label class="radio-pill"><input type="radio" name="payment" value="Online (send payment link)" checked><span>Pay online (we'll send a secure link)</span></label>
+                      <label class="radio-pill"><input type="radio" name="payment" value="Pay driver"><span>Pay the driver (card or cash)</span></label>
+                    </div>
+                  </fieldset>
+
+                  <label class="checkbox full">
+                    <input type="checkbox" name="agree_terms" value="yes" required>
+                    I agree to the <a href="terms.html" target="_blank">terms & cancellation policy</a>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- PRICE SUMMARY -->
+            <aside class="summary" aria-live="polite">
+              <h2>Your booking</h2>
+              <dl>
+                <div class="summary__row"><dt>Route</dt><dd id="sum-route">—</dd></div>
+                <div class="summary__row"><dt>When</dt><dd id="sum-when">—</dd></div>
+                <div class="summary__row"><dt>Vehicle</dt><dd id="sum-vehicle">—</dd></div>
+              </dl>
+              <dl id="sum-lines"></dl>
+              <div class="summary__total"><span>Total</span><strong id="sum-total">—</strong></div>
+              <button class="btn btn--primary btn--block" type="submit">Send booking request</button>
+              <p class="summary__note" id="sum-note" style="margin-top:0.8rem"></p>
+            </aside>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

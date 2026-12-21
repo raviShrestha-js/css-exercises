@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sydney Airport & Cruise Transfers | Harbourline Transfers</title>
+  <meta name="description" content="Fixed-price transfers from Sydney Airport and the cruise terminals to anywhere in Sydney, Newcastle, Central Coast, Richmond, Campbelltown and more. Book online in 2 minutes.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO + QUICK QUOTE -->
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>Sydney Airport & cruise transfers at a fixed price</h1>
+          <p class="hero__lead">
+            Door-to-door rides from Sydney Airport, Circular Quay and White Bay to anywhere in Sydney,
+            all the way to Newcastle, Richmond, Campbelltown and the Central Coast.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="book.html">Book your transfer</a>
+            <a class="btn btn--outline" data-site-href="tel" href="#">Call <span data-site="phoneDisplay"></span></a>
+          </div>
+          <ul class="hero__points">
+            <li>Price fixed when you book</li>
+            <li>Free flight tracking</li>
+            <li>Child seats available</li>
+            <li>24/7</li>
+          </ul>
+        </div>
+
+        <form class="quote-card" id="quick-quote">
+          <h2>Get an instant price</h2>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="qq-pickup">Pickup from</label>
+              <select id="qq-pickup" name="pickup"></select>
+            </div>
+            <div class="field full">
+              <label for="qq-suburb">Going to (suburb)</label>
+              <input type="text" id="qq-suburb" name="suburb" list="suburb-list" placeholder="e.g. Parramatta" autocomplete="off">
+            </div>
+            <div class="field full">
+              <label for="qq-passengers">Passengers</label>
+              <select id="qq-passengers" name="passengers">
+                <option>1</option><option selected>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option><option>8</option>
+                <option>9</option><option>10</option><option>11</option>
+              </select>
+            </div>
+          </div>
+          <p class="price-preview" id="qq-result" aria-live="polite"></p>
+          <button class="btn btn--primary btn--block" type="submit">Continue booking →</button>
+        </form>
+        <datalist id="suburb-list"></datalist>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center">
+          <h2>Where we pick you up</h2>
+          <p class="section__intro">Whether you've just landed or stepped off a cruise ship, your driver will be waiting.</p>
+        </div>
+        <div class="grid grid--3">
+          <a class="card card--link" href="airport-transfers.html">
+            <div class="card__icon" aria-hidden="true">✈️</div>
+            <h3>Sydney Airport</h3>
+            <p>International (T1) and Domestic (T2/T3) pickups. We track your flight and wait if it's late.</p>
+            <span class="more">Airport transfers →</span>
+          </a>
+          <a class="card card--link" href="cruise-transfers.html">
+            <div class="card__icon" aria-hidden="true">🛳️</div>
+            <h3>Cruise terminals</h3>
+            <p>Overseas Passenger Terminal at Circular Quay and White Bay Cruise Terminal. Plenty of luggage space.</p>
+            <span class="more">Cruise transfers →</span>
+          </a>
+          <a class="card card--link" href="service-areas.html">
+            <div class="card__icon" aria-hidden="true">📍</div>
+            <h3>Sydney & regional NSW</h3>
+            <p>CBD, Parramatta, Penrith, Richmond, Campbelltown, Central Coast, Wollongong, Newcastle and more.</p>
+            <span class="more">Areas & prices →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="text-center">
+          <h2>How it works</h2>
+          <p class="section__intro">Booking takes about two minutes.</p>
+        </div>
+        <ol class="steps grid grid--4">
+          <li>
+            <h3>Enter your trip</h3>
+            <p>Pickup point, suburb, date and number of passengers.</p>
+          </li>
+          <li>
+            <h3>Choose a vehicle</h3>
+            <p>See the fixed price for each vehicle before you book.</p>
+          </li>
+          <li>
+            <h3>Get confirmation</h3>
+            <p>We confirm by SMS and email and send your driver's details before pickup.</p>
+          </li>
+          <li>
+            <h3>Enjoy the ride</h3>
+            <p>Your driver meets you, helps with bags and takes you straight to the door.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FLEET PREVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center">
+          <h2>A vehicle for every group</h2>
+          <p class="section__intro">From solo travellers to families and groups of 11 with luggage.</p>
+        </div>
+        <div class="grid grid--4">
+          <article class="card fleet-card">
+            <div class="fleet-card__img" aria-hidden="true">🚗</div>
+            <div class="fleet-card__body">
+              <h3>Sedan</h3>
+              <ul class="fleet-specs"><li>3 passengers</li><li>3 bags</li></ul>
+              <p class="fleet-card__price">From <span data-vehicle-from="sedan"></span></p>
+            </div>
+          </article>
+          <article class="card fleet-card">
+            <div class="fleet-card__img" aria-hidden="true">🚙</div>
+            <div class="fleet-card__body">
+              <h3>SUV</h3>
+              <ul class="fleet-specs"><li>4 passengers</li><li>4 bags</li></ul>
+              <p class="fleet-card__price">From <span data-vehicle-from="suv"></span></p>
+            </div>
+          </article>
+          <article class="card fleet-card">
+            <div class="fleet-card__img" aria-hidden="true">🚐</div>
+            <div class="fleet-card__body">
+              <h3>People Mover</h3>
+              <ul class="fleet-specs"><li>7 passengers</li><li>7 bags</li></ul>
+              <p class="fleet-card__price">From <span data-vehicle-from="people"></span></p>
+            </div>
+          </article>
+          <article class="card fleet-card">
+            <div class="fleet-card__img" aria-hidden="true">🚌</div>
+            <div class="fleet-card__body">
+              <h3>Minibus</h3>
+              <ul class="fleet-specs"><li>11 passengers</li><li>11 bags</li></ul>
+              <p class="fleet-card__price">From <span data-vehicle-from="minibus"></span></p>
+            </div>
+          </article>
+        </div>
+        <p class="text-center" style="margin-top:2rem"><a class="btn btn--dark" href="fleet.html">See the full fleet</a></p>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section section--alt">
+      <div class="container split">
+        <div>
+          <h2>Why travellers choose us</h2>
+          <ul class="check-list">
+            <li><strong>Fixed prices</strong>: tolls and airport parking are included, with no surge pricing.</li>
+            <li><strong>Flight tracking</strong>: if your flight is late, we wait at no extra cost.</li>
+            <li><strong>Free waiting time</strong>: 45 minutes at the airport, 60 minutes at cruise terminals.</li>
+            <li><strong>Child seats</strong>: baby and booster seats fitted before we arrive.</li>
+            <li><strong>Local, authorised drivers</strong>: licensed, insured and checked.</li>
+            <li><strong>Long-distance specialists</strong>: Newcastle, Central Coast, Wollongong and Blue Mountains.</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Popular routes</h3>
+          <ul class="check-list">
+            <li>Sydney Airport → Sydney CBD · from <strong data-from-zone="z1"></strong></li>
+            <li>Sydney Airport → Parramatta · from <strong data-from-zone="z3"></strong></li>
+            <li>Sydney Airport → Campbelltown · from <strong data-from-zone="z4"></strong></li>
+            <li>Sydney Airport → Richmond / Penrith · from <strong data-from-zone="z5"></strong></li>
+            <li>Sydney Airport → Central Coast · from <strong data-from-zone="z6"></strong></li>
+            <li><a href="airport-to-newcastle.html">Sydney Airport → Newcastle</a> · from <strong data-from-zone="z7"></strong></li>
+          </ul>
+          <a class="btn btn--dark" href="service-areas.html">All areas & prices</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (replace with your real Google reviews) -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center">
+          <h2>What our customers say</h2>
+          <p class="section__intro">Sample reviews. Replace these with your own real Google reviews.</p>
+        </div>
+        <div class="grid grid--3">
+          <figure class="card testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Example review: driver was waiting with a sign even though our flight was an hour late."</blockquote>
+            <cite>Customer name, Parramatta</cite>
+          </figure>
+          <figure class="card testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Example review: easy pickup from White Bay with all our cruise luggage."</blockquote>
+            <cite>Customer name, Newcastle</cite>
+          </figure>
+          <figure class="card testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Example review: booked a people mover for 6 of us, child seats were already fitted."</blockquote>
+            <cite>Customer name, Campbelltown</cite>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band">
+      <div class="container">
+        <div>
+          <h2>Ready to book your transfer?</h2>
+          <p>Get a fixed price in seconds, with no account needed.</p>
+        </div>
+        <a class="btn btn--primary" href="book.html">Book now</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

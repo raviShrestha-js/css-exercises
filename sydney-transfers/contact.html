@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Harbourline Transfers</title>
+  <meta name="description" content="Contact us for Sydney Airport and cruise transfer bookings and quotes. Call, WhatsApp or email, 24/7.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact us</h1>
+        <p>We answer 24/7. For the fastest reply, call or WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>Get in touch</h2>
+          <ul class="contact-list">
+            <li><span class="card__icon" aria-hidden="true">📞</span><div><strong>Phone</strong><br><a data-site-href="tel" href="#"><span data-site="phoneDisplay"></span></a></div></li>
+            <li><span class="card__icon" aria-hidden="true">💬</span><div><strong>WhatsApp</strong><br><a data-site-href="whatsapp" href="#">Message us on WhatsApp</a></div></li>
+            <li><span class="card__icon" aria-hidden="true">✉️</span><div><strong>Email</strong><br><a data-site-href="mail" href="#"><span data-site="email"></span></a></div></li>
+            <li><span class="card__icon" aria-hidden="true">🕒</span><div><strong>Hours</strong><br><span data-site="hours"></span></div></li>
+          </ul>
+        </div>
+        <form class="booking-step" name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+          <h2>Send us a message</h2>
+          <input type="hidden" name="form-name" value="contact">
+          <p class="is-hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+          <div class="form-grid">
+            <div class="field"><label for="c-name">Name</label><input type="text" id="c-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="c-phone">Phone</label><input type="tel" id="c-phone" name="phone" autocomplete="tel"></div>
+            <div class="field full"><label for="c-email">Email</label><input type="email" id="c-email" name="email" required autocomplete="email"></div>
+            <div class="field full"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required placeholder="Group bookings, corporate accounts, questions..."></textarea></div>
+            <div class="full"><button class="btn btn--primary" type="submit">Send message</button></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
