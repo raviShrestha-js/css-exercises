@@ -1,0 +1,4 @@
+# Used when Netlify is connected to GitHub. Set "Base directory" to sydney-transfers in Netlify.
+[build]
+  command = "node tools/build.js && node --test"
+  publish = "."

@@ -1,77 +1,93 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sydney Cruise Terminal Transfers | Harbourline Transfers</title>
-  <meta name="description" content="Transfers to and from the Overseas Passenger Terminal (Circular Quay) and White Bay Cruise Terminal. Fixed prices, big luggage space, all of Sydney and NSW.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
-  <script src="js/pricing.js" defer></script>
-  <script src="js/booking.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sydney cruise terminal transfers | Harbourline Transfers</title>
+<meta name="description" content="Cars and minibuses between Sydney’s cruise terminals at Circular Quay and White Bay, the airports, hotels and homes. Fixed price and room for all the luggage.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sydney cruise terminal transfers | Harbourline Transfers">
+<meta property="og:description" content="Cars and minibuses between Sydney’s cruise terminals at Circular Quay and White Bay, the airports, hotels and homes. Fixed price and room for all the luggage.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html" aria-current="page">Cruise</a>
+      <a href="service-areas.html">Areas and prices</a>
+      <a href="fleet.html">Vehicles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<section class="lead"><div class="wrap"><h1>Cruise ship transfers</h1><p>To the ship with time to spare, or home from it without the taxi queue. Room for every suitcase.</p></div></section>
+<section class="band"><div class="wrap">
+  <h2>First, check your terminal</h2>
+  <p>Sydney has two, about 6 km apart by road. Your cruise ticket says which one you need.</p>
+  <div class="meets">
+    <article><h3>Circular Quay</h3><p>The Overseas Passenger Terminal in The Rocks, across the cove from the Opera House. Ships too tall to pass under the Harbour Bridge berth here.</p><p>George Street and the streets around it are busy on ship days, so we agree the meeting point by text.</p><p><a class="btn" href="book.html?dir=from&amp;terminal=opc">Book Circular Quay</a></p></article>
+    <article><h3>White Bay</h3><p>West of the bridge, in Rozelle. There is no train station at the terminal, and little shade or shelter on the walk to a bus.</p><p>On cruise days cars must come in by James Craig Road. Robert Street in Balmain is not an entrance, whatever the map says.</p><p><a class="btn" href="book.html?dir=from&amp;terminal=white-bay">Book White Bay</a></p></article>
+    <article><h3>Straight from the airport</h3><p>Flying in to join a cruise? We take you from arrivals to the ship, or to a hotel for the night first.</p><p>From <strong data-from="inner">$75</strong> for a sedan from Sydney Airport, or <strong data-wsi="inner">$150</strong> from Western Sydney Airport.</p><p><a class="btn" href="book.html?dir=from&amp;terminal=syd-t1&amp;end=opc">Book airport to ship</a></p></article>
+  </div>
+</div></section>
+<section class="band sand"><div class="wrap two">
+  <div><h2>Coming off the ship</h2><p>Your cruise line gives each deck a time to leave. Use that as your pickup time, and we wait <span data-site="waitCruise">60</span> minutes free in case the queue is slow.</p><p>If you fly home the same day, leave a wide margin. Ships do come in late, and flights do not wait.</p></div>
+  <div><h2>How big a car?</h2><p>Count the suitcases, not just the people. Two couples with four large cases fit an SUV. Four people with a case and a carry-on each are happier in a people mover.</p><p><a href="fleet.html">Compare the vehicles</a></p></div>
+</div></section>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Cruise terminal transfers</h1>
-        <p>Getting on or off a cruise ship? We cover the Overseas Passenger Terminal and White Bay, with room for all your luggage.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="grid grid--2">
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">🛳️</div>
-            <h3>Overseas Passenger Terminal (Circular Quay)</h3>
-            <p>Sydney's main cruise terminal, next to the Harbour Bridge in The Rocks. Traffic is busy on ship days, so we plan pickups around disembarkation times.</p>
-            <a class="btn btn--dark" href="book.html?pickup=opc">Book OPC transfer</a>
-          </article>
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">⚓</div>
-            <h3>White Bay Cruise Terminal (Rozelle)</h3>
-            <p>Used by many large ships. Public transport is limited here, so a pre-booked transfer is the easiest way in and out.</p>
-            <a class="btn btn--dark" href="book.html?pickup=white-bay">Book White Bay transfer</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--alt">
-      <div class="container split">
-        <div>
-          <h2>Why book a cruise transfer?</h2>
-          <ul class="check-list">
-            <li>60 minutes free waiting: disembarking can be slow</li>
-            <li>People movers and minibuses for big suitcases</li>
-            <li>Direct airport ↔ cruise terminal transfers on the same day</li>
-            <li>Pickups from your hotel or home anywhere in Sydney and NSW</li>
-            <li>Fixed price agreed before you travel</li>
-          </ul>
-        </div>
-        <div class="info-box">
-          <h3>Airport ↔ cruise terminal</h3>
-          <p>Flying in for your cruise? Book straight from Sydney Airport to OPC or White Bay.</p>
-          <p>Sedan from <strong data-from-zone="z1"></strong> one way.</p>
-          <a class="btn btn--dark" href="book.html?pickup=syd-t1">Book airport → cruise</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="container">
-        <div>
-          <h2>Get your fixed price now</h2>
-          <p>Book online in about two minutes, or call us any time.</p>
-        </div>
-        <a class="btn btn--primary" href="book.html">Book now</a>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
+<section class="close">
+  <div class="wrap">
+    <div><h2>Know your price before you fly</h2><p>It takes about two minutes, and you pay nothing until we confirm.</p></div>
+    <a class="btn" href="book.html">Book a transfer</a>
+  </div>
+</section>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<nav class="quick" aria-label="Quick contact">
+  <a data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a data-link="whatsapp" href="https://wa.me/61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="btn" href="book.html">Book</a>
+</nav>
+<!-- /build:footer -->
 </body>
 </html>

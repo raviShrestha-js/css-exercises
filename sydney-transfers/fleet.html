@@ -1,94 +1,121 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Fleet | Harbourline Transfers</title>
-  <meta name="description" content="Sedans, SUVs, people movers, minibuses and luxury cars for Sydney Airport and cruise transfers.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
-  <script src="js/pricing.js" defer></script>
-  <script src="js/booking.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our vehicles | Harbourline Transfers</title>
+<meta name="description" content="Sedans, SUVs, people movers, minibuses and luxury sedans for airport and cruise transfers, with baby and booster seats fitted before we arrive.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Our vehicles | Harbourline Transfers">
+<meta property="og:description" content="Sedans, SUVs, people movers, minibuses and luxury sedans for airport and cruise transfers, with baby and booster seats fitted before we arrive.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html">Cruise</a>
+      <a href="service-areas.html">Areas and prices</a>
+      <a href="fleet.html" aria-current="page">Vehicles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<section class="lead"><div class="wrap"><h1>Vehicles</h1><p>From one person with a laptop bag to eleven with suitcases. You pay for the vehicle, not per person.</p></div></section>
+<section class="band" style="padding-top:2rem"><div class="wrap"><h2 class="sr">Choose a size</h2><div class="fleet" data-render="fleet"><!-- build:fleet -->
+<article class="vehicle">
+  <img src="images/vehicles/sedan.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>Sedan</h3>
+  <p>Solo travellers and couples.</p>
+  <p class="spec">3 people, 3 large bags<br>Toyota Camry or similar</p>
+  <p class="from">from <strong>$75</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/suv.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>SUV</h3>
+  <p>Small families, or a few more bags.</p>
+  <p class="spec">4 people, 4 large bags<br>Toyota Kluger or similar</p>
+  <p class="from">from <strong>$90</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/people.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>People mover</h3>
+  <p>Bigger families and cruise luggage.</p>
+  <p class="spec">7 people, 7 large bags<br>Kia Carnival or similar</p>
+  <p class="from">from <strong>$110</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/minibus.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>Minibus</h3>
+  <p>Groups, teams and wedding parties.</p>
+  <p class="spec">11 people, 11 large bags<br>Toyota HiAce Commuter or similar</p>
+  <p class="from">from <strong>$160</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/luxury.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>Luxury sedan</h3>
+  <p>Business trips and special occasions.</p>
+  <p class="spec">3 people, 3 large bags<br>Mercedes-Benz E-Class or similar</p>
+  <p class="from">from <strong>$140</strong></p>
+</article>
+<!-- /build:fleet --></div></div></section>
+<section class="band sand"><div class="wrap two">
+  <div><h2>Will the bags fit?</h2><p>A large bag is a full-size checked suitcase. A cabin bag or backpack rides with you and does not count. A folded pram counts as one large bag.</p><p>Surfboards, golf clubs and bikes are fine if we know about them. Put them in the notes when you book.</p></div>
+  <div><h2>Child seats</h2><p>Baby seats are <span data-extra="babySeat">$15</span> and booster seats <span data-extra="boosterSeat">$10</span>. We fit them before we leave, so you are not wrestling with straps at the kerb. Tell us each child’s age in the notes and we will bring the right one.</p></div>
+</div></section>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Our fleet</h1>
-        <p>Clean, modern, air-conditioned vehicles, all with baby and booster seats on request. Replace the icons with photos of your own cars.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="grid grid--3">
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚗</div>
-            <div class="fleet-card__body">
-              <h3>Sedan</h3>
-              <ul class="fleet-specs"><li>👤 3 passengers</li><li>🧳 3 bags</li></ul>
-              <p>Comfortable and good value for solo travellers and couples.</p>
-              <p><small>Toyota Camry or similar</small></p>
-              <p class="fleet-card__price">From <span data-vehicle-from="sedan"></span> one way</p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚙</div>
-            <div class="fleet-card__body">
-              <h3>SUV</h3>
-              <ul class="fleet-specs"><li>👤 4 passengers</li><li>🧳 4 bags</li></ul>
-              <p>Extra room for small families and more luggage.</p>
-              <p><small>Toyota Kluger or similar</small></p>
-              <p class="fleet-card__price">From <span data-vehicle-from="suv"></span> one way</p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚐</div>
-            <div class="fleet-card__body">
-              <h3>People Mover</h3>
-              <ul class="fleet-specs"><li>👤 7 passengers</li><li>🧳 7 bags</li></ul>
-              <p>Ideal for families and cruise passengers with big suitcases.</p>
-              <p><small>Kia Carnival or similar</small></p>
-              <p class="fleet-card__price">From <span data-vehicle-from="people"></span> one way</p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚌</div>
-            <div class="fleet-card__body">
-              <h3>Minibus</h3>
-              <ul class="fleet-specs"><li>👤 11 passengers</li><li>🧳 11 bags</li></ul>
-              <p>Groups, sports teams and corporate travel.</p>
-              <p><small>Toyota HiAce Commuter or similar</small></p>
-              <p class="fleet-card__price">From <span data-vehicle-from="minibus"></span> one way</p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">✨</div>
-            <div class="fleet-card__body">
-              <h3>Luxury Sedan</h3>
-              <ul class="fleet-specs"><li>👤 3 passengers</li><li>🧳 3 bags</li></ul>
-              <p>Premium cars for business travel and special occasions.</p>
-              <p><small>Mercedes E-Class or similar</small></p>
-              <p class="fleet-card__price">From <span data-vehicle-from="luxury"></span> one way</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="container">
-        <div>
-          <h2>Get your fixed price now</h2>
-          <p>Book online in about two minutes, or call us any time.</p>
-        </div>
-        <a class="btn btn--primary" href="book.html">Book now</a>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
+<section class="close">
+  <div class="wrap">
+    <div><h2>Know your price before you fly</h2><p>It takes about two minutes, and you pay nothing until we confirm.</p></div>
+    <a class="btn" href="book.html">Book a transfer</a>
+  </div>
+</section>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<nav class="quick" aria-label="Quick contact">
+  <a data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a data-link="whatsapp" href="https://wa.me/61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="btn" href="book.html">Book</a>
+</nav>
+<!-- /build:footer -->
 </body>
 </html>

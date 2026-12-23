@@ -1,53 +1,182 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Service Areas & Prices | Harbourline Transfers</title>
-  <meta name="description" content="Fixed prices for airport and cruise transfers to every Sydney suburb, plus Newcastle, Central Coast, Wollongong, Richmond, Campbelltown and the Blue Mountains.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
-  <script src="js/pricing.js" defer></script>
-  <script src="js/booking.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Areas and prices | Harbourline Transfers</title>
+<meta name="description" content="Fixed prices from Sydney Airport, Western Sydney Airport and the cruise terminals to every part of Sydney, Newcastle, the Central Coast, Wollongong and the Blue Mountains.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Areas and prices | Harbourline Transfers">
+<meta property="og:description" content="Fixed prices from Sydney Airport, Western Sydney Airport and the cruise terminals to every part of Sydney, Newcastle, the Central Coast, Wollongong and the Blue Mountains.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html">Cruise</a>
+      <a href="service-areas.html" aria-current="page">Areas and prices</a>
+      <a href="fleet.html">Vehicles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<section class="lead"><div class="wrap"><h1>Areas and prices</h1><p>One way, for the whole vehicle, with tolls, airport parking and GST included. It is the same price in both directions.</p></div></section>
+<section class="band"><div class="wrap">
+  <h2>Sydney Airport and cruise terminals</h2>
+  <div class="scroll wide" data-render="priceTable" tabindex="0" role="region" aria-label="Prices from Sydney Airport and the cruise terminals"><!-- build:priceTable -->
+<table>
+  <thead><tr><th scope="col">Area</th><th scope="col">Sedan<small>up to 3</small></th><th scope="col">SUV<small>up to 4</small></th><th scope="col">People mover<small>up to 7</small></th><th scope="col">Minibus<small>up to 11</small></th><th scope="col">Luxury sedan<small>up to 3</small></th></tr></thead>
+  <tbody>
+    <tr><th scope="row">City and inner suburbs</th><td>$75</td><td>$90</td><td>$110</td><td>$160</td><td>$140</td></tr>
+    <tr><th scope="row">Eastern suburbs, lower north shore and inner west</th><td>$90</td><td>$105</td><td>$125</td><td>$180</td><td>$160</td></tr>
+    <tr><th scope="row">St George and Sutherland Shire</th><td>$95</td><td>$110</td><td>$130</td><td>$185</td><td>$165</td></tr>
+    <tr><th scope="row">Northern beaches and upper north shore</th><td>$115</td><td>$135</td><td>$155</td><td>$215</td><td>$195</td></tr>
+    <tr><th scope="row">Parramatta, the Hills and western Sydney</th><td>$110</td><td>$130</td><td>$150</td><td>$210</td><td>$190</td></tr>
+    <tr><th scope="row">Campbelltown, Liverpool and the south-west</th><td>$120</td><td>$140</td><td>$165</td><td>$230</td><td>$210</td></tr>
+    <tr><th scope="row">Penrith, Richmond and the Hawkesbury</th><td>$150</td><td>$175</td><td>$200</td><td>$270</td><td>$250</td></tr>
+    <tr><th scope="row">Blue Mountains</th><td>$210</td><td>$240</td><td>$270</td><td>$370</td><td>$340</td></tr>
+    <tr><th scope="row">Central Coast</th><td>$220</td><td>$250</td><td>$280</td><td>$380</td><td>$350</td></tr>
+    <tr><th scope="row">Wollongong and the Illawarra</th><td>$210</td><td>$240</td><td>$270</td><td>$370</td><td>$340</td></tr>
+    <tr><th scope="row">Newcastle and the Hunter</th><td>$350</td><td>$390</td><td>$430</td><td>$560</td><td>$520</td></tr>
+  </tbody>
+</table>
+<!-- /build:priceTable --></div>
+  <h2 style="margin-top:3.5rem">Western Sydney Airport</h2>
+  <div class="scroll wide" data-render="wsiTable" tabindex="0" role="region" aria-label="Prices from Western Sydney Airport"><!-- build:wsiTable -->
+<table>
+  <thead><tr><th scope="col">Area</th><th scope="col">Sedan<small>up to 3</small></th><th scope="col">SUV<small>up to 4</small></th><th scope="col">People mover<small>up to 7</small></th><th scope="col">Minibus<small>up to 11</small></th><th scope="col">Luxury sedan<small>up to 3</small></th></tr></thead>
+  <tbody>
+    <tr><th scope="row">City and inner suburbs</th><td>$150</td><td>$175</td><td>$200</td><td>$270</td><td>$250</td></tr>
+    <tr><th scope="row">Eastern suburbs, lower north shore and inner west</th><td>$155</td><td>$180</td><td>$205</td><td>$280</td><td>$255</td></tr>
+    <tr><th scope="row">St George and Sutherland Shire</th><td>$135</td><td>$155</td><td>$180</td><td>$250</td><td>$225</td></tr>
+    <tr><th scope="row">Northern beaches and upper north shore</th><td>$165</td><td>$190</td><td>$215</td><td>$290</td><td>$265</td></tr>
+    <tr><th scope="row">Parramatta, the Hills and western Sydney</th><td>$110</td><td>$130</td><td>$150</td><td>$210</td><td>$190</td></tr>
+    <tr><th scope="row">Campbelltown, Liverpool and the south-west</th><td>$85</td><td>$100</td><td>$120</td><td>$175</td><td>$155</td></tr>
+    <tr><th scope="row">Penrith, Richmond and the Hawkesbury</th><td>$100</td><td>$115</td><td>$140</td><td>$200</td><td>$180</td></tr>
+    <tr><th scope="row">Blue Mountains</th><td>$160</td><td>$185</td><td>$215</td><td>$300</td><td>$270</td></tr>
+    <tr><th scope="row">Central Coast</th><td>$240</td><td>$270</td><td>$300</td><td>$400</td><td>$370</td></tr>
+    <tr><th scope="row">Wollongong and the Illawarra</th><td>$210</td><td>$240</td><td>$270</td><td>$370</td><td>$340</td></tr>
+    <tr><th scope="row">Newcastle and the Hunter</th><td>$360</td><td>$400</td><td>$440</td><td>$570</td><td>$530</td></tr>
+  </tbody>
+</table>
+<!-- /build:wsiTable --></div>
+  <p style="margin-top:1.5rem">Pickups from 10pm to 5am add <span data-price="night">15</span>%. Booking a return takes <span data-price="back">5</span>% off both trips. Baby seats are <span data-extra="babySeat">$15</span>, boosters <span data-extra="boosterSeat">$10</span> and extra stops <span data-extra="extraStop">$15</span>.</p>
+</div></section>
+<section class="band sand"><div class="wrap">
+  <h2>Find your suburb</h2>
+  <p>Not here? <a href="book.html">Send a request anyway</a> and we will text you a price.</p>
+  <div class="areas" data-render="suburbs"><!-- build:suburbs -->
+<section class="area" id="inner">
+  <h3>City and inner suburbs</h3>
+  <p>From $75, or $150 from Western Sydney Airport</p>
+  <ul><li>Sydney CBD</li><li>The Rocks</li><li>Circular Quay</li><li>Barangaroo</li><li>Darling Harbour</li><li>Pyrmont</li><li>Ultimo</li><li>Haymarket</li><li>Chippendale</li><li>Surry Hills</li><li>Darlinghurst</li><li>Potts Point</li><li>Woolloomooloo</li><li>Kings Cross</li><li>Paddington</li><li>Redfern</li><li>Waterloo</li><li>Zetland</li><li>Alexandria</li><li>Rosebery</li><li>Mascot</li><li>Newtown</li><li>Erskineville</li><li>Glebe</li><li>Annandale</li><li>Leichhardt</li><li>Balmain</li><li>Rozelle</li><li>Marrickville</li><li>Arncliffe</li><li>Rockdale</li><li>Brighton-Le-Sands</li><li>Kogarah</li></ul>
+</section>
+<section class="area" id="east">
+  <h3>Eastern suburbs, lower north shore and inner west</h3>
+  <p>From $90, or $155 from Western Sydney Airport</p>
+  <ul><li>Bondi</li><li>Bondi Beach</li><li>Bondi Junction</li><li>Bronte</li><li>Coogee</li><li>Randwick</li><li>Maroubra</li><li>Double Bay</li><li>Rose Bay</li><li>Vaucluse</li><li>Watsons Bay</li><li>North Sydney</li><li>Milsons Point</li><li>Kirribilli</li><li>Neutral Bay</li><li>Cremorne</li><li>Mosman</li><li>Crows Nest</li><li>St Leonards</li><li>Lane Cove</li><li>Willoughby</li><li>Chatswood</li><li>Drummoyne</li><li>Five Dock</li><li>Concord</li><li>Ashfield</li><li>Burwood</li><li>Strathfield</li><li>Canterbury</li><li>Campsie</li><li>Bankstown</li></ul>
+</section>
+<section class="area" id="shire">
+  <h3>St George and Sutherland Shire</h3>
+  <p>From $95, or $135 from Western Sydney Airport</p>
+  <ul><li>Hurstville</li><li>Sans Souci</li><li>Sylvania</li><li>Miranda</li><li>Caringbah</li><li>Cronulla</li><li>Kirrawee</li><li>Sutherland</li><li>Gymea</li><li>Jannali</li><li>Menai</li><li>Engadine</li><li>Heathcote</li></ul>
+</section>
+<section class="area" id="north">
+  <h3>Northern beaches and upper north shore</h3>
+  <p>From $115, or $165 from Western Sydney Airport</p>
+  <ul><li>Manly</li><li>Freshwater</li><li>Brookvale</li><li>Dee Why</li><li>Narrabeen</li><li>Frenchs Forest</li><li>Belrose</li><li>Mona Vale</li><li>Newport</li><li>Avalon Beach</li><li>Palm Beach</li><li>Gordon</li><li>Pymble</li><li>St Ives</li><li>Turramurra</li><li>Wahroonga</li><li>Hornsby</li></ul>
+</section>
+<section class="area" id="west">
+  <h3>Parramatta, the Hills and western Sydney</h3>
+  <p>From $110, or $110 from Western Sydney Airport</p>
+  <ul><li>Parramatta</li><li>Westmead</li><li>Harris Park</li><li>Granville</li><li>Auburn</li><li>Lidcombe</li><li>Sydney Olympic Park</li><li>Rhodes</li><li>Ryde</li><li>Macquarie Park</li><li>Epping</li><li>Carlingford</li><li>Castle Hill</li><li>Baulkham Hills</li><li>Bella Vista</li><li>Norwest</li><li>Kellyville</li><li>Rouse Hill</li><li>Seven Hills</li><li>Blacktown</li><li>Toongabbie</li><li>Wentworthville</li><li>Merrylands</li><li>Fairfield</li><li>Cabramatta</li></ul>
+</section>
+<section class="area" id="southwest">
+  <h3>Campbelltown, Liverpool and the south-west</h3>
+  <p>From $120, or $85 from Western Sydney Airport</p>
+  <ul><li>Liverpool</li><li>Casula</li><li>Moorebank</li><li>Prestons</li><li>Edmondson Park</li><li>Leppington</li><li>Austral</li><li>Badgerys Creek</li><li>Glenfield</li><li>Macquarie Fields</li><li>Ingleburn</li><li>Minto</li><li>Leumeah</li><li>Campbelltown</li><li>Gregory Hills</li><li>Oran Park</li><li>Narellan</li><li>Camden</li><li>Appin</li><li>Picton</li><li>Wilton</li></ul>
+</section>
+<section class="area" id="outerwest">
+  <h3>Penrith, Richmond and the Hawkesbury</h3>
+  <p>From $150, or $100 from Western Sydney Airport</p>
+  <ul><li>Penrith</li><li>St Marys</li><li>Mount Druitt</li><li>Emu Plains</li><li>Glenmore Park</li><li>Jordan Springs</li><li>Marsden Park</li><li>Schofields</li><li>Riverstone</li><li>Box Hill</li><li>McGraths Hill</li><li>Windsor</li><li>Richmond</li><li>North Richmond</li><li>Kurrajong</li></ul>
+</section>
+<section class="area" id="mountains">
+  <h3>Blue Mountains</h3>
+  <p>From $210, or $160 from Western Sydney Airport</p>
+  <ul><li>Glenbrook</li><li>Blaxland</li><li>Springwood</li><li>Lawson</li><li>Wentworth Falls</li><li>Leura</li><li>Katoomba</li><li>Blackheath</li></ul>
+</section>
+<section class="area" id="coast">
+  <h3>Central Coast</h3>
+  <p>From $220, or $240 from Western Sydney Airport</p>
+  <ul><li>Gosford</li><li>Woy Woy</li><li>Ettalong Beach</li><li>Umina Beach</li><li>Erina</li><li>Terrigal</li><li>Avoca Beach</li><li>Tuggerah</li><li>Wyong</li><li>The Entrance</li><li>Toukley</li></ul>
+</section>
+<section class="area" id="illawarra">
+  <h3>Wollongong and the Illawarra</h3>
+  <p>From $210, or $210 from Western Sydney Airport</p>
+  <ul><li>Thirroul</li><li>Bulli</li><li>Corrimal</li><li>Fairy Meadow</li><li>Wollongong</li><li>Port Kembla</li><li>Dapto</li><li>Shellharbour</li><li>Kiama</li></ul>
+</section>
+<section class="area" id="hunter">
+  <h3>Newcastle and the Hunter</h3>
+  <p>From $350, or $360 from Western Sydney Airport</p>
+  <ul><li>Morisset</li><li>Swansea</li><li>Belmont</li><li>Charlestown</li><li>Newcastle</li><li>Newcastle West</li><li>Merewether</li><li>Hamilton</li><li>Maitland</li><li>Cessnock</li><li>Pokolbin</li><li>Raymond Terrace</li><li>Nelson Bay</li></ul>
+</section>
+<!-- /build:suburbs --></div>
+</div></section>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Service areas & prices</h1>
-        <p>One-way prices from Sydney Airport or the cruise terminals. Tolls, parking and GST included. Return trips save 5%.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <h2>Price table</h2>
-        <p class="section__intro">Late night pickups (10pm–5am) add 15%. Extras like child seats are added when you book.</p>
-        <div class="table-wrap"><table id="price-table"></table></div>
-      </div>
-    </section>
-
-    <section class="section section--alt">
-      <div class="container">
-        <h2>Suburbs we cover</h2>
-        <p class="section__intro">Can't see your suburb? You can still book: we'll confirm a price by SMS before anything is charged.</p>
-        <div class="grid grid--2" id="zone-list"></div>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="container">
-        <div>
-          <h2>Get your fixed price now</h2>
-          <p>Book online in about two minutes, or call us any time.</p>
-        </div>
-        <a class="btn btn--primary" href="book.html">Book now</a>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
+<section class="close">
+  <div class="wrap">
+    <div><h2>Know your price before you fly</h2><p>It takes about two minutes, and you pay nothing until we confirm.</p></div>
+    <a class="btn" href="book.html">Book a transfer</a>
+  </div>
+</section>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<nav class="quick" aria-label="Quick contact">
+  <a data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a data-link="whatsapp" href="https://wa.me/61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="btn" href="book.html">Book</a>
+</nav>
+<!-- /build:footer -->
 </body>
 </html>

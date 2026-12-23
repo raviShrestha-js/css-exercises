@@ -1,238 +1,247 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sydney Airport & Cruise Transfers | Harbourline Transfers</title>
-  <meta name="description" content="Fixed-price transfers from Sydney Airport and the cruise terminals to anywhere in Sydney, Newcastle, Central Coast, Richmond, Campbelltown and more. Book online in 2 minutes.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
-  <script src="js/pricing.js" defer></script>
-  <script src="js/booking.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sydney airport and cruise transfers at a fixed price | Harbourline Transfers</title>
+<meta name="description" content="Booked cars from Sydney Airport, Western Sydney Airport and the cruise terminals to any suburb, and on to Newcastle, Wollongong and the Blue Mountains. See your fixed price now.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sydney airport and cruise transfers at a fixed price | Harbourline Transfers">
+<meta property="og:description" content="Booked cars from Sydney Airport, Western Sydney Airport and the cruise terminals to any suburb, and on to Newcastle, Wollongong and the Blue Mountains. See your fixed price now.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html">Cruise</a>
+      <a href="service-areas.html">Areas and prices</a>
+      <a href="fleet.html">Vehicles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-text">
+    <h1>Off the plane or ship, straight to your door</h1>
+    <p>Booked cars from both Sydney airports and the cruise terminals, at a price fixed when you book.</p>
+  </div>
+  <img class="harbour" src="images/harbour.svg" alt="A white people mover drives past Sydney Harbour, with a cruise ship, a ferry, the Harbour Bridge and the Opera House behind it." width="1600" height="700" fetchpriority="high">
+</section>
+<div class="wrap finder-slot">
+<!-- build:finder -->
+<form class="finder" action="book.html" method="get" data-finder>
+  <fieldset class="seg">
+    <legend class="sr">Direction</legend>
+    <label><input type="radio" name="dir" value="from" checked><span>From airport or ship</span></label>
+    <label><input type="radio" name="dir" value="to"><span>To airport or ship</span></label>
+  </fieldset>
+  <div class="finder-row">
+    <p class="f"><label for="f-terminal">Airport or ship</label>
+      <select id="f-terminal" name="terminal"><option value="syd-t1">Sydney Airport T1 International</option><option value="syd-t23">Sydney Airport T2/T3 Domestic</option><option value="wsi">Western Sydney Airport (WSI)</option><option value="opc">Circular Quay, Overseas Passenger Terminal</option><option value="white-bay">White Bay Cruise Terminal</option></select></p>
+    <p class="f"><label for="f-suburb">Suburb or town</label>
+      <input id="f-suburb" name="suburb" type="text" data-suburb autocomplete="off" placeholder="Try Richmond or Newcastle" value=""></p>
+    <p class="f f-small"><label for="f-people">People</label>
+      <select id="f-people" name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select></p>
+    <button class="btn" type="submit">See price</button>
+  </div>
+  <p class="finder-out" role="status">Choose a suburb and your fixed price appears here.</p>
+</form>
+<!-- /build:finder -->
+</div>
 
-  <main>
-    <!-- HERO + QUICK QUOTE -->
-    <section class="hero">
-      <div class="container">
-        <div>
-          <h1>Sydney Airport & cruise transfers at a fixed price</h1>
-          <p class="hero__lead">
-            Door-to-door rides from Sydney Airport, Circular Quay and White Bay to anywhere in Sydney,
-            all the way to Newcastle, Richmond, Campbelltown and the Central Coast.
-          </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="book.html">Book your transfer</a>
-            <a class="btn btn--outline" data-site-href="tel" href="#">Call <span data-site="phoneDisplay"></span></a>
-          </div>
-          <ul class="hero__points">
-            <li>Price fixed when you book</li>
-            <li>Free flight tracking</li>
-            <li>Child seats available</li>
-            <li>24/7</li>
-          </ul>
-        </div>
+<dl class="wrap promises">
+  <div><dt>Fixed price</dt><dd>Tolls, airport parking and GST are already in it.</dd></div>
+  <div><dt><span data-site="waitAirport">45</span> minutes free</dt><dd>Waiting time after you land, and <span data-site="waitCruise">60</span> minutes at the ship.</dd></div>
+  <div><dt>Late flight? Fine</dt><dd>We watch your flight and move the pickup with it.</dd></div>
+  <div><dt>Change of plan</dt><dd>Cancel free up to <span data-site="cancelHours">24</span> hours before pickup.</dd></div>
+</dl>
 
-        <form class="quote-card" id="quick-quote">
-          <h2>Get an instant price</h2>
-          <div class="form-grid">
-            <div class="field full">
-              <label for="qq-pickup">Pickup from</label>
-              <select id="qq-pickup" name="pickup"></select>
-            </div>
-            <div class="field full">
-              <label for="qq-suburb">Going to (suburb)</label>
-              <input type="text" id="qq-suburb" name="suburb" list="suburb-list" placeholder="e.g. Parramatta" autocomplete="off">
-            </div>
-            <div class="field full">
-              <label for="qq-passengers">Passengers</label>
-              <select id="qq-passengers" name="passengers">
-                <option>1</option><option selected>2</option><option>3</option><option>4</option>
-                <option>5</option><option>6</option><option>7</option><option>8</option>
-                <option>9</option><option>10</option><option>11</option>
-              </select>
-            </div>
-          </div>
-          <p class="price-preview" id="qq-result" aria-live="polite"></p>
-          <button class="btn btn--primary btn--block" type="submit">Continue booking →</button>
-        </form>
-        <datalist id="suburb-list"></datalist>
+<section class="mapband" aria-labelledby="map-h">
+  <div class="wrap">
+    <!-- build:map -->
+<div class="map">
+  <svg viewBox="0 0 640 800" aria-hidden="true">
+    <path class="land" d="M-2000 -400L712.8 -439.2L652.9 -25.2L623.0 14.4L587.0 18.0L560.1 25.2L563.1 39.6L593.0 34.2L618.5 32.4L614.0 46.8L587.0 59.4L554.1 64.8L524.1 86.4L503.2 106.2L491.2 118.8L480.7 140.4L464.2 169.2L453.7 198.0L435.8 237.6L413.3 261.0L398.3 297.0L374.4 325.8L362.4 333.0L338.4 325.8L329.5 334.8L347.4 347.4L362.4 349.2L357.9 381.6L353.4 406.8L350.4 423.7L353.4 433.8L338.4 435.6L323.5 441.0L314.5 442.8L326.5 445.7L338.4 443.5L348.3 439.2L347.4 457.2L341.4 478.8L335.4 493.2L323.5 484.2L308.5 484.2L308.5 496.8L329.5 498.6L328.0 509.4L313.0 518.4L310.0 529.2L284.5 561.6L260.6 579.6L241.1 610.2L236.6 648.0L236.6 671.4L224.6 705.6L221.6 738.0L212.6 820.8L-2000 1200Z"/>
+    <path class="lake" d="M443.3 136.8L455.2 154.8L446.3 180.0L431.3 165.6ZM404.3 234.0L422.3 223.2L419.3 244.8L404.3 255.6Z"/>
+    <path class="road" data-road="Sydney CBD" pathLength="1" d="M316.6 475.2L326.2 449.3"/>
+    <path class="road" data-road="Manly" pathLength="1" d="M316.6 475.2L326.2 449.3L335.4 432.0L349.8 423.7"/>
+    <path class="road" data-road="Parramatta" pathLength="1" d="M316.6 475.2L293.5 455.4L264.5 430.2"/>
+    <path class="road" data-road="Campbelltown" pathLength="1" d="M316.6 475.2L278.5 477.0L242.6 475.2L224.6 496.8L207.9 520.2"/>
+    <path class="road" data-road="Penrith" pathLength="1" d="M316.6 475.2L293.5 455.4L264.5 430.2L218.6 421.2L171.9 407.2"/>
+    <path class="road" data-road="Richmond" pathLength="1" d="M316.6 475.2L293.5 455.4L264.5 430.2L233.6 392.4L189.0 352.1"/>
+    <path class="road" data-road="Katoomba" pathLength="1" d="M316.6 475.2L293.5 455.4L264.5 430.2L218.6 421.2L171.9 407.2L131.8 388.8L95.8 394.2L57.2 393.1"/>
+    <path class="road" data-road="Gosford" pathLength="1" d="M316.6 475.2L326.2 449.3L314.5 424.8L296.5 396.0L314.5 352.8L326.5 316.8L341.4 288.0L366.0 289.8"/>
+    <path class="road" data-road="Wollongong" pathLength="1" d="M316.6 475.2L299.5 496.8L272.5 522.0L257.6 561.6L224.6 615.6L231.5 649.4"/>
+    <path class="road" data-road="Newcastle" pathLength="1" d="M316.6 475.2L326.2 449.3L314.5 424.8L296.5 396.0L314.5 352.8L326.5 316.8L341.4 288.0L377.4 241.2L401.3 183.6L434.3 126.0L467.2 108.0L497.2 110.5"/>
+    <path class="road" data-road="Pokolbin" pathLength="1" d="M316.6 475.2L326.2 449.3L314.5 424.8L296.5 396.0L314.5 352.8L326.5 316.8L341.4 288.0L377.4 241.2L401.3 183.6L434.3 126.0L413.3 86.4L350.4 59.4"/>
+  </svg>
+  <span class="hub" style="left:49.46%;top:59.40%">Sydney Airport</span>
+  <span class="hub hub-w" style="left:27.94%;top:57.02%">Western Sydney Airport</span>
+  <a class="stop stop-r" style="left:50.96%;top:56.16%" data-to="Sydney CBD" data-km="10" data-time="20 to 35 minutes" aria-label="Sydney CBD" href="airport-to-sydney-cbd.html"><span>Sydney CBD</span></a>
+  <a class="stop stop-r" style="left:54.66%;top:52.96%" data-to="Manly" data-km="24" data-time="40 to 60 minutes" aria-label="Manly" href="airport-to-manly.html"><span>Manly</span></a>
+  <a class="stop stop-l" style="left:41.32%;top:53.78%" data-to="Parramatta" data-km="26" data-time="35 to 60 minutes" aria-label="Parramatta" href="airport-to-parramatta.html"><span>Parramatta</span></a>
+  <a class="stop stop-l" style="left:32.48%;top:65.03%" data-to="Campbelltown" data-km="48" data-time="40 to 65 minutes" aria-label="Campbelltown" href="airport-to-campbelltown.html"><span>Campbelltown</span></a>
+  <a class="stop stop-l" style="left:26.86%;top:50.90%" data-to="Penrith" data-km="60" data-time="55 to 85 minutes" aria-label="Penrith" href="airport-to-penrith.html"><span>Penrith</span></a>
+  <a class="stop stop-l" style="left:29.53%;top:44.01%" data-to="Richmond" data-km="66" data-time="65 to 90 minutes" aria-label="Richmond" href="airport-to-richmond.html"><span>Richmond</span></a>
+  <a class="stop stop-b" style="left:8.94%;top:49.14%" data-to="Katoomba" data-km="112" data-time="1 hour 45 to 2 hours 15 minutes" aria-label="Katoomba" href="airport-to-katoomba.html"><span>Katoomba</span></a>
+  <a class="stop stop-r" style="left:57.19%;top:36.22%" data-to="Gosford" data-km="86" data-time="1 hour 20 to 1 hour 50 minutes" aria-label="Gosford" href="airport-to-gosford.html"><span>Gosford</span></a>
+  <a class="stop stop-l" style="left:36.17%;top:81.18%" data-to="Wollongong" data-km="78" data-time="1 hour 10 to 1 hour 35 minutes" aria-label="Wollongong" href="airport-to-wollongong.html"><span>Wollongong</span></a>
+  <a class="stop stop-l" style="left:77.68%;top:13.82%" data-to="Newcastle" data-km="170" data-time="2 hours 15 to 2 hours 50 minutes" aria-label="Newcastle" href="airport-to-newcastle.html"><span>Newcastle</span></a>
+  <a class="stop stop-l" style="left:54.75%;top:7.42%" data-to="Pokolbin" data-km="168" data-time="2 hours 15 to 2 hours 50 minutes" aria-label="Hunter Valley" href="airport-to-pokolbin.html"><span>Hunter Valley</span></a>
+</div>
+<!-- /build:map -->
+    <div class="trip">
+      <h2 id="map-h">From the CBD to the vineyards</h2>
+      <p>Choose a place on the map to see the drive and the price from Sydney Airport.</p>
+      <div class="trip-card" aria-live="polite">
+        <h3>Newcastle</h3>
+        <p></p>
+        <ul></ul>
+        <div class="acts"><a class="btn" href="book.html">Book this trip</a><a href="airport-to-newcastle.html">More about Newcastle</a></div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <!-- SERVICES -->
-    <section class="section">
-      <div class="container">
-        <div class="text-center">
-          <h2>Where we pick you up</h2>
-          <p class="section__intro">Whether you've just landed or stepped off a cruise ship, your driver will be waiting.</p>
-        </div>
-        <div class="grid grid--3">
-          <a class="card card--link" href="airport-transfers.html">
-            <div class="card__icon" aria-hidden="true">✈️</div>
-            <h3>Sydney Airport</h3>
-            <p>International (T1) and Domestic (T2/T3) pickups. We track your flight and wait if it's late.</p>
-            <span class="more">Airport transfers →</span>
-          </a>
-          <a class="card card--link" href="cruise-transfers.html">
-            <div class="card__icon" aria-hidden="true">🛳️</div>
-            <h3>Cruise terminals</h3>
-            <p>Overseas Passenger Terminal at Circular Quay and White Bay Cruise Terminal. Plenty of luggage space.</p>
-            <span class="more">Cruise transfers →</span>
-          </a>
-          <a class="card card--link" href="service-areas.html">
-            <div class="card__icon" aria-hidden="true">📍</div>
-            <h3>Sydney & regional NSW</h3>
-            <p>CBD, Parramatta, Penrith, Richmond, Campbelltown, Central Coast, Wollongong, Newcastle and more.</p>
-            <span class="more">Areas & prices →</span>
-          </a>
-        </div>
-      </div>
-    </section>
+<section class="band">
+  <div class="wrap">
+    <h2>Where we meet you</h2>
+    <div class="meets">
+      <article><h3>Sydney Airport</h3><p>International at T1, and domestic at T2 and T3. We text you the meeting point when you land, or your driver can wait inside with your name on a sign.</p><p><a href="airport-transfers.html">Sydney Airport pickups</a></p></article>
+      <article><h3>Western Sydney Airport</h3><p>Sydney’s new airport at Badgerys Creek has its own, lower prices for Penrith, Liverpool, Campbelltown and the rest of the west.</p><p><a href="airport-transfers.html#wsi">Western Sydney Airport pickups</a></p></article>
+      <article><h3>Cruise terminals</h3><p>Circular Quay and White Bay. Tell us the ship and your time to leave it, and we will have a car big enough for the luggage.</p><p><a href="cruise-transfers.html">Cruise ship pickups</a></p></article>
+    </div>
+  </div>
+</section>
 
-    <!-- HOW IT WORKS -->
-    <section class="section section--alt">
-      <div class="container">
-        <div class="text-center">
-          <h2>How it works</h2>
-          <p class="section__intro">Booking takes about two minutes.</p>
-        </div>
-        <ol class="steps grid grid--4">
-          <li>
-            <h3>Enter your trip</h3>
-            <p>Pickup point, suburb, date and number of passengers.</p>
-          </li>
-          <li>
-            <h3>Choose a vehicle</h3>
-            <p>See the fixed price for each vehicle before you book.</p>
-          </li>
-          <li>
-            <h3>Get confirmation</h3>
-            <p>We confirm by SMS and email and send your driver's details before pickup.</p>
-          </li>
-          <li>
-            <h3>Enjoy the ride</h3>
-            <p>Your driver meets you, helps with bags and takes you straight to the door.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+<section class="band skyband">
+  <div class="wrap">
+    <h2>Pick the size, not the seat</h2>
+    <p>You pay for the whole vehicle, however many of you there are.</p>
+    <div class="fleet" data-render="fleet"><!-- build:fleet -->
+<article class="vehicle">
+  <img src="images/vehicles/sedan.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>Sedan</h3>
+  <p>Solo travellers and couples.</p>
+  <p class="spec">3 people, 3 large bags<br>Toyota Camry or similar</p>
+  <p class="from">from <strong>$75</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/suv.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>SUV</h3>
+  <p>Small families, or a few more bags.</p>
+  <p class="spec">4 people, 4 large bags<br>Toyota Kluger or similar</p>
+  <p class="from">from <strong>$90</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/people.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>People mover</h3>
+  <p>Bigger families and cruise luggage.</p>
+  <p class="spec">7 people, 7 large bags<br>Kia Carnival or similar</p>
+  <p class="from">from <strong>$110</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/minibus.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>Minibus</h3>
+  <p>Groups, teams and wedding parties.</p>
+  <p class="spec">11 people, 11 large bags<br>Toyota HiAce Commuter or similar</p>
+  <p class="from">from <strong>$160</strong></p>
+</article>
+<article class="vehicle">
+  <img src="images/vehicles/luxury.svg" alt="" width="400" height="160" loading="lazy">
+  <h3>Luxury sedan</h3>
+  <p>Business trips and special occasions.</p>
+  <p class="spec">3 people, 3 large bags<br>Mercedes-Benz E-Class or similar</p>
+  <p class="from">from <strong>$140</strong></p>
+</article>
+<!-- /build:fleet --></div>
+  </div>
+</section>
 
-    <!-- FLEET PREVIEW -->
-    <section class="section">
-      <div class="container">
-        <div class="text-center">
-          <h2>A vehicle for every group</h2>
-          <p class="section__intro">From solo travellers to families and groups of 11 with luggage.</p>
-        </div>
-        <div class="grid grid--4">
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚗</div>
-            <div class="fleet-card__body">
-              <h3>Sedan</h3>
-              <ul class="fleet-specs"><li>3 passengers</li><li>3 bags</li></ul>
-              <p class="fleet-card__price">From <span data-vehicle-from="sedan"></span></p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚙</div>
-            <div class="fleet-card__body">
-              <h3>SUV</h3>
-              <ul class="fleet-specs"><li>4 passengers</li><li>4 bags</li></ul>
-              <p class="fleet-card__price">From <span data-vehicle-from="suv"></span></p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚐</div>
-            <div class="fleet-card__body">
-              <h3>People Mover</h3>
-              <ul class="fleet-specs"><li>7 passengers</li><li>7 bags</li></ul>
-              <p class="fleet-card__price">From <span data-vehicle-from="people"></span></p>
-            </div>
-          </article>
-          <article class="card fleet-card">
-            <div class="fleet-card__img" aria-hidden="true">🚌</div>
-            <div class="fleet-card__body">
-              <h3>Minibus</h3>
-              <ul class="fleet-specs"><li>11 passengers</li><li>11 bags</li></ul>
-              <p class="fleet-card__price">From <span data-vehicle-from="minibus"></span></p>
-            </div>
-          </article>
-        </div>
-        <p class="text-center" style="margin-top:2rem"><a class="btn btn--dark" href="fleet.html">See the full fleet</a></p>
-      </div>
-    </section>
+<section class="band">
+  <div class="wrap">
+    <h2>How the day goes</h2>
+    <ol class="day">
+      <li><h3>The day before</h3><p>We text your driver’s name, number and car.</p></li>
+      <li><h3>You land</h3><p>We already know if you are early or late. Turn on your phone and the meeting point is there.</p></li>
+      <li><h3>You find us</h3><p>Your driver helps with the bags. Child seats are already fitted.</p></li>
+      <li><h3>You are home</h3><p>Or at the hotel, the ship or the wedding. You pay the price you were quoted.</p></li>
+    </ol>
+  </div>
+</section>
 
-    <!-- WHY US -->
-    <section class="section section--alt">
-      <div class="container split">
-        <div>
-          <h2>Why travellers choose us</h2>
-          <ul class="check-list">
-            <li><strong>Fixed prices</strong>: tolls and airport parking are included, with no surge pricing.</li>
-            <li><strong>Flight tracking</strong>: if your flight is late, we wait at no extra cost.</li>
-            <li><strong>Free waiting time</strong>: 45 minutes at the airport, 60 minutes at cruise terminals.</li>
-            <li><strong>Child seats</strong>: baby and booster seats fitted before we arrive.</li>
-            <li><strong>Local, authorised drivers</strong>: licensed, insured and checked.</li>
-            <li><strong>Long-distance specialists</strong>: Newcastle, Central Coast, Wollongong and Blue Mountains.</li>
-          </ul>
-        </div>
-        <div class="info-box">
-          <h3>Popular routes</h3>
-          <ul class="check-list">
-            <li>Sydney Airport → Sydney CBD · from <strong data-from-zone="z1"></strong></li>
-            <li>Sydney Airport → Parramatta · from <strong data-from-zone="z3"></strong></li>
-            <li>Sydney Airport → Campbelltown · from <strong data-from-zone="z4"></strong></li>
-            <li>Sydney Airport → Richmond / Penrith · from <strong data-from-zone="z5"></strong></li>
-            <li>Sydney Airport → Central Coast · from <strong data-from-zone="z6"></strong></li>
-            <li><a href="airport-to-newcastle.html">Sydney Airport → Newcastle</a> · from <strong data-from-zone="z7"></strong></li>
-          </ul>
-          <a class="btn btn--dark" href="service-areas.html">All areas & prices</a>
-        </div>
-      </div>
-    </section>
+<section class="band sand" id="reviews" hidden>
+  <div class="wrap"><h2>What passengers say</h2><div class="reviews"></div></div>
+</section>
 
-    <!-- TESTIMONIALS (replace with your real Google reviews) -->
-    <section class="section">
-      <div class="container">
-        <div class="text-center">
-          <h2>What our customers say</h2>
-          <p class="section__intro">Sample reviews. Replace these with your own real Google reviews.</p>
-        </div>
-        <div class="grid grid--3">
-          <figure class="card testimonial">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>"Example review: driver was waiting with a sign even though our flight was an hour late."</blockquote>
-            <cite>Customer name, Parramatta</cite>
-          </figure>
-          <figure class="card testimonial">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>"Example review: easy pickup from White Bay with all our cruise luggage."</blockquote>
-            <cite>Customer name, Newcastle</cite>
-          </figure>
-          <figure class="card testimonial">
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>"Example review: booked a people mover for 6 of us, child seats were already fitted."</blockquote>
-            <cite>Customer name, Campbelltown</cite>
-          </figure>
-        </div>
-      </div>
-    </section>
+<section class="band sand">
+  <div class="wrap two">
+    <div>
+      <h2>Quick answers</h2>
+      <p>There are more on the <a href="faq.html">questions page</a>, or call <a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a>.</p>
+    </div>
+    <div class="qa">
+      <details><summary>Do I pay now?</summary><p>No. You send a request, we confirm the car, and then you pay by secure link or pay the driver on the day.</p></details>
+      <details><summary>What if my suburb is not listed?</summary><p>Type it anyway and send the request. We text you a price, and nothing is booked until you say yes.</p></details>
+      <details><summary>Can you take a pram, a surfboard or a wheelchair?</summary><p>Prams and boards, yes. For a wheelchair, call us first so we can tell you honestly whether we have the right vehicle.</p></details>
+      <details><summary>Is it cheaper to book the return now?</summary><p>Yes, by <span data-price="back">5</span>%. Choose “Return” on the booking form.</p></details>
+    </div>
+  </div>
+</section>
 
-    <!-- CTA -->
-    <section class="cta-band">
-      <div class="container">
-        <div>
-          <h2>Ready to book your transfer?</h2>
-          <p>Get a fixed price in seconds, with no account needed.</p>
-        </div>
-        <a class="btn btn--primary" href="book.html">Book now</a>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
+<section class="close">
+  <div class="wrap">
+    <div><h2>Know your price before you fly</h2><p>It takes about two minutes, and you pay nothing until we confirm.</p></div>
+    <a class="btn" href="book.html">Book a transfer</a>
+  </div>
+</section>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<nav class="quick" aria-label="Quick contact">
+  <a data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a data-link="whatsapp" href="https://wa.me/61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="btn" href="book.html">Book</a>
+</nav>
+<!-- /build:footer -->
 </body>
 </html>

@@ -1,52 +1,99 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | Harbourline Transfers</title>
-  <meta name="description" content="Contact us for Sydney Airport and cruise transfer bookings and quotes. Call, WhatsApp or email, 24/7.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us | Harbourline Transfers</title>
+<meta name="description" content="Call, WhatsApp or email us about a Sydney airport or cruise transfer, a group booking, or a change to a trip you have booked.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact us | Harbourline Transfers">
+<meta property="og:description" content="Call, WhatsApp or email us about a Sydney airport or cruise transfer, a group booking, or a change to a trip you have booked.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
-
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Contact us</h1>
-        <p>We answer 24/7. For the fastest reply, call or WhatsApp.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container split">
-        <div>
-          <h2>Get in touch</h2>
-          <ul class="contact-list">
-            <li><span class="card__icon" aria-hidden="true">📞</span><div><strong>Phone</strong><br><a data-site-href="tel" href="#"><span data-site="phoneDisplay"></span></a></div></li>
-            <li><span class="card__icon" aria-hidden="true">💬</span><div><strong>WhatsApp</strong><br><a data-site-href="whatsapp" href="#">Message us on WhatsApp</a></div></li>
-            <li><span class="card__icon" aria-hidden="true">✉️</span><div><strong>Email</strong><br><a data-site-href="mail" href="#"><span data-site="email"></span></a></div></li>
-            <li><span class="card__icon" aria-hidden="true">🕒</span><div><strong>Hours</strong><br><span data-site="hours"></span></div></li>
-          </ul>
-        </div>
-        <form class="booking-step" name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
-          <h2>Send us a message</h2>
-          <input type="hidden" name="form-name" value="contact">
-          <p class="is-hidden"><label>Leave this empty: <input name="bot-field"></label></p>
-          <div class="form-grid">
-            <div class="field"><label for="c-name">Name</label><input type="text" id="c-name" name="name" required autocomplete="name"></div>
-            <div class="field"><label for="c-phone">Phone</label><input type="tel" id="c-phone" name="phone" autocomplete="tel"></div>
-            <div class="field full"><label for="c-email">Email</label><input type="email" id="c-email" name="email" required autocomplete="email"></div>
-            <div class="field full"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required placeholder="Group bookings, corporate accounts, questions..."></textarea></div>
-            <div class="full"><button class="btn btn--primary" type="submit">Send message</button></div>
-          </div>
-        </form>
-      </div>
-    </section>
-
-  </main>
-
-  <div id="site-footer"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html">Cruise</a>
+      <a href="service-areas.html">Areas and prices</a>
+      <a href="fleet.html">Vehicles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<section class="lead"><div class="wrap"><h1>Contact</h1><p>Travelling today? Call. For anything else, a message is fine.</p></div></section>
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>Talk to us</h2>
+    <ul class="ticks">
+      <li>Phone: <a data-link="tel" href="tel:+61491570006"><b><span data-site="phoneDisplay">0491 570 006</span></b></a></li>
+      <li>WhatsApp: <a data-link="whatsapp" href="https://wa.me/61491570006"><b>start a chat</b></a></li>
+      <li>Email: <a data-link="mail" href="mailto:bookings@example.com.au"><b><span data-site="email">bookings@example.com.au</span></b></a></li>
+      <li>Hours: <b><span data-site="hours">24 hours, 7 days</span></b></li>
+    </ul>
+    <p>Want a price? The <a href="book.html">booking form</a> shows it straight away, with no need to wait for us.</p>
+  </div>
+  <form id="contact-form" name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="website">
+    <h2>Send a message</h2>
+    <input type="hidden" name="form-name" value="contact">
+    <p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+    <div class="grid">
+      <p class="f full"><label for="c-topic">What is it about?</label><select id="c-topic" name="topic"><option>A question</option><option>Change or cancel a booking</option><option>Group or event</option><option>Business account</option><option>Lost property</option><option>Feedback or complaint</option></select></p>
+      <p class="f full" id="c-ref-wrap"><label for="c-ref">Booking reference</label><input type="text" id="c-ref" name="reference" autocomplete="off"></p>
+      <p class="f"><label for="c-name">Name</label><input type="text" id="c-name" name="name" required autocomplete="name"></p>
+      <p class="f"><label for="c-phone">Phone (optional)</label><input type="tel" id="c-phone" name="phone" autocomplete="tel"></p>
+      <p class="f full"><label for="c-email">Email</label><input type="email" id="c-email" name="email" required autocomplete="email"></p>
+      <p class="f full"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="5" required></textarea></p>
+      <div class="full"><button class="btn" type="submit">Send message</button></div>
+    </div>
+  </form>
+</div></section>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<nav class="quick" aria-label="Quick contact">
+  <a data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a data-link="whatsapp" href="https://wa.me/61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="btn" href="book.html">Book</a>
+</nav>
+<!-- /build:footer -->
 </body>
 </html>

@@ -1,50 +1,100 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQs | Harbourline Transfers</title>
-  <meta name="description" content="Answers to common questions about our Sydney Airport and cruise transfers: prices, waiting time, child seats, payment and cancellations.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions and answers | Harbourline Transfers</title>
+<meta name="description" content="Answers about prices, waiting time, late flights, child seats, payment and cancelling a Sydney airport or cruise transfer.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Questions and answers | Harbourline Transfers">
+<meta property="og:description" content="Answers about prices, waiting time, late flights, child seats, payment and cancelling a Sydney airport or cruise transfer.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html">Cruise</a>
+      <a href="service-areas.html">Areas and prices</a>
+      <a href="fleet.html">Vehicles</a>
+      <a href="faq.html" aria-current="page">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<section class="lead"><div class="wrap"><h1>Questions</h1><p>If yours is not here, call <a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a> or <a data-link="whatsapp" href="https://wa.me/61491570006">send a WhatsApp message</a>.</p></div></section>
+<section class="band"><div class="wrap prose qa">
+<h2>Price and payment</h2>
+<details><summary>Is the price really fixed?</summary><p>Yes. It includes tolls, airport parking and GST, and traffic does not change it. It only changes if you change the trip, for example with an extra stop, or if we wait longer than the free time.</p></details>
+<details><summary>When do I pay?</summary><p>After we confirm the car. You can pay by card with a secure link, or pay the driver by card or cash.</p></details>
+<details><summary>Does it cost more at night?</summary><p>Pickups between 10pm and 5am cost <span data-price="night">15</span>% more. The booking form includes this in the price it shows you.</p></details>
+<details><summary>Is the price per person?</summary><p>No, it is for the whole vehicle.</p></details>
+<h2>At the airport or ship</h2>
+<details><summary>What if my flight is late?</summary><p>We watch the flight and send the driver for the new time. You do not pay for the delay.</p></details>
+<details><summary>How long will the driver wait?</summary><p><span data-site="waitAirport">45</span> minutes from landing at the airport and <span data-site="waitCruise">60</span> minutes at the cruise terminal, free. After that it is <span data-site="waitRate">$1.50 a minute</span>. If you are held up at customs, text us.</p></details>
+<details><summary>Which airport am I flying to?</summary><p>Look at the code on your ticket. SYD is Sydney Airport at Mascot. WSI is Western Sydney International at Badgerys Creek. They are about an hour apart, so choose carefully on the booking form.</p></details>
+<details><summary>How will I find the driver?</summary><p>We text you the meeting point, the driver’s name and the number plate. With meet and greet, the driver stands inside with your name on a sign.</p></details>
+<h2>Changing your booking</h2>
+<details><summary>Can I cancel?</summary><p>Yes, free of charge up to <span data-site="cancelHours">24</span> hours before pickup. After that we charge <span data-site="lateCancelPercent">50</span>% of the fare.</p></details>
+<details><summary>How do I change the time or address?</summary><p><a href="contact.html?topic=Change+or+cancel+a+booking">Send us a message</a> with your booking reference, or call if it is within a day.</p></details>
+<details><summary>Can I book for today?</summary><p>If pickup is at least <span data-price="notice">3</span> hours away, use the form. For anything sooner, please call.</p></details>
+<h2>Children, bags and groups</h2>
+<details><summary>Do you have child seats?</summary><p>Yes, baby seats and boosters. Add them when you book and they will be fitted before we arrive.</p></details>
+<details><summary>There are more than eleven of us. Can you help?</summary><p>Yes, with two vehicles or more. <a href="contact.html?topic=Group+or+event">Tell us about the group</a>.</p></details>
+<details><summary>Can you carry a wheelchair?</summary><p>A folding wheelchair fits in the boot of most of our vehicles. If you need to stay in the chair, call first and we will tell you honestly whether we can help.</p></details>
+</div></section>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Frequently asked questions</h1>
-        <p>Can't find what you need? Call or WhatsApp us any time.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container faq" style="max-width:820px">
-        <details><summary>How do I book?</summary><div><p>Use the <a href='book.html'>online booking form</a>. You'll see your price straight away. You can also call or WhatsApp us.</p></div></details>
-        <details><summary>Is the price fixed?</summary><div><p>Yes. The price you see when booking includes GST, tolls and airport parking. The only extra costs are anything you add, like extra stops or long waiting time beyond the free period.</p></div></details>
-        <details><summary>What if my flight is delayed?</summary><div><p>We track your flight number and adjust the pickup automatically. You won't be charged for flight delays.</p></div></details>
-        <details><summary>How much free waiting time do I get?</summary><div><p>45 minutes after landing at the airport and 60 minutes at the cruise terminals. After that, waiting is charged at a small per-minute rate. <em>(Set your own rate here.)</em></p></div></details>
-        <details><summary>Do you provide child seats?</summary><div><p>Yes, baby seats (0–4 years) and booster seats (4–8 years). Add them when you book and they'll be fitted before we arrive.</p></div></details>
-        <details><summary>How do I pay?</summary><div><p>You can pay online by card using a secure payment link we send you, or pay the driver by card or cash.</p></div></details>
-        <details><summary>What is your cancellation policy?</summary><div><p>Free cancellation up to 24 hours before pickup. See our <a href='terms.html'>terms</a> for details. <em>(Set your own policy.)</em></p></div></details>
-        <details><summary>Do you go outside Sydney?</summary><div><p>Yes: Newcastle, the Hunter, Central Coast, Wollongong, the Blue Mountains, Richmond, Windsor, Campbelltown, Camden and more. See <a href='service-areas.html'>areas & prices</a>.</p></div></details>
-        <details><summary>Can I book a return trip?</summary><div><p>Yes. Choose 'Return trip' when booking and you'll get 5% off the total.</p></div></details>
-        <details><summary>Is there a late night charge?</summary><div><p>Pickups between 10pm and 5am have a 15% surcharge, shown in your price before you book.</p></div></details>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="container">
-        <div>
-          <h2>Get your fixed price now</h2>
-          <p>Book online in about two minutes, or call us any time.</p>
-        </div>
-        <a class="btn btn--primary" href="book.html">Book now</a>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
+<section class="close">
+  <div class="wrap">
+    <div><h2>Know your price before you fly</h2><p>It takes about two minutes, and you pay nothing until we confirm.</p></div>
+    <a class="btn" href="book.html">Book a transfer</a>
+  </div>
+</section>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<nav class="quick" aria-label="Quick contact">
+  <a data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a data-link="whatsapp" href="https://wa.me/61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="btn" href="book.html">Book</a>
+</nav>
+<!-- /build:footer -->
 </body>
 </html>

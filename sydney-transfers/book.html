@@ -1,219 +1,206 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book a Transfer | Harbourline Transfers</title>
-  <meta name="description" content="Book your Sydney Airport or cruise terminal transfer online. See your fixed price instantly.">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/site.js" defer></script>
-  <script src="js/pricing.js" defer></script>
-  <script src="js/booking.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book your transfer | Harbourline Transfers</title>
+<meta name="description" content="Book a car to or from Sydney Airport, Western Sydney Airport or a cruise ship. The price updates as you go and you pay nothing until we confirm.">
+<!-- build:head -->
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/touch-icon.png">
+<meta name="theme-color" content="#bfe6f2">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book your transfer | Harbourline Transfers">
+<meta property="og:description" content="Book a car to or from Sydney Airport, Western Sydney Airport or a cruise ship. The price updates as you go and you pay nothing until we confirm.">
+<script src="js/site.js" defer></script>
+<script src="js/pricing.js" defer></script>
+<script src="js/quote.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/booking.js" defer></script>
+<!-- /build:head -->
 </head>
 <body>
-  <div id="site-header"></div>
+<!-- build:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="airport-transfers.html">Airports</a>
+      <a href="cruise-transfers.html">Cruise</a>
+      <a href="service-areas.html">Areas and prices</a>
+      <a href="fleet.html">Vehicles</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a class="tel" data-link="tel" href="tel:+61491570006"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-site="phoneDisplay">0491 570 006</span></a>
+      <a class="btn" href="book.html" aria-current="page">Book</a>
+    </nav>
+  </div>
+</header>
+<!-- /build:header -->
+<main id="main">
+<div class="wrap book">
+  <div>
+    <h1 class="sr">Book your transfer</h1>
+    <noscript><p class="note">This form needs JavaScript. Please call <a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a> to book.</p></noscript>
+    <ol class="steps" aria-label="Booking steps"><li><button type="button">Trip</button></li><li><button type="button">Vehicle</button></li><li><button type="button">Your details</button></li></ol>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <h1>Book your transfer</h1>
-        <p>Your price updates as you go. Nothing is charged until we confirm your booking.</p>
-      </div>
-    </section>
+    <!-- Sent with Netlify Forms. To use Formspree instead, change action to your https://formspree.io/f/… address. -->
+    <form id="booking" name="booking" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="website" novalidate>
+      <input type="hidden" name="form-name" value="booking">
+      <input type="hidden" name="reference"><input type="hidden" name="area"><input type="hidden" name="quoted_total"><input type="hidden" name="price_breakdown">
+      <p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
 
-    <section class="section section--alt">
-      <div class="container">
-        <!--
-          This form is sent with Netlify Forms (free). Bookings arrive in your Netlify
-          dashboard and by email. Using Formspree instead? Change the <form> line to:
-          <form id="booking-form" action="https://formspree.io/f/YOUR_ID" method="POST">
-        -->
-        <form id="booking-form" name="booking" method="POST" action="thank-you.html"
-              data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="booking">
-          <p class="is-hidden"><label>Leave this empty: <input name="bot-field"></label></p>
-
-          <!-- Filled in by the calculator so you see the price in your email -->
-          <input type="hidden" name="vehicle" id="h-vehicle">
-          <input type="hidden" name="price_zone" id="h-zone">
-          <input type="hidden" name="quoted_total_aud" id="h-total">
-          <input type="hidden" name="price_breakdown" id="h-breakdown">
-
-          <div class="booking-layout">
-            <div>
-              <!-- STEP 1: TRIP -->
-              <div class="booking-step">
-                <h2><span class="step-num">1</span> Your trip</h2>
-
-                <fieldset class="field" style="margin-bottom:1rem">
-                  <legend>Journey</legend>
-                  <div class="radio-row">
-                    <label class="radio-pill"><input type="radio" name="journey" value="one-way" checked><span>One way</span></label>
-                    <label class="radio-pill"><input type="radio" name="journey" value="return"><span>Return trip</span></label>
-                  </div>
-                </fieldset>
-
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="pickup">Pickup from</label>
-                    <select id="pickup" name="pickup_location" required></select>
-                  </div>
-                  <div class="field">
-                    <label for="dropoff">Drop-off at</label>
-                    <select id="dropoff" name="dropoff_location" required></select>
-                  </div>
-
-                  <div class="form-grid full is-hidden" id="pickup-address-wrap">
-                    <div class="field">
-                      <label for="pickup-address">Pickup street address</label>
-                      <input type="text" id="pickup-address" name="pickup_address" placeholder="e.g. 12 Smith St" autocomplete="street-address">
-                    </div>
-                    <div class="field">
-                      <label for="pickup-suburb">Pickup suburb</label>
-                      <input type="text" id="pickup-suburb" name="pickup_suburb" list="suburb-list" placeholder="e.g. Campbelltown" autocomplete="off">
-                    </div>
-                  </div>
-
-                  <div class="form-grid full is-hidden" id="dropoff-address-wrap">
-                    <div class="field">
-                      <label for="dropoff-address">Drop-off street address</label>
-                      <input type="text" id="dropoff-address" name="dropoff_address" placeholder="e.g. 12 Smith St or hotel name" autocomplete="street-address">
-                    </div>
-                    <div class="field">
-                      <label for="dropoff-suburb">Drop-off suburb</label>
-                      <input type="text" id="dropoff-suburb" name="dropoff_suburb" list="suburb-list" placeholder="e.g. Newcastle" autocomplete="off">
-                    </div>
-                  </div>
-
-                  <p class="alert alert--warn full is-hidden" id="route-warning" role="alert"></p>
-
-                  <div class="field">
-                    <label for="date">Pickup date</label>
-                    <input type="date" id="date" name="pickup_date" required>
-                  </div>
-                  <div class="field">
-                    <label for="time">Pickup time</label>
-                    <input type="time" id="time" name="pickup_time" required>
-                    <p class="hint">For airport pickups, use your flight's landing time.</p>
-                  </div>
-
-                  <div class="field full">
-                    <label for="flight" id="flight-label">Flight number</label>
-                    <input type="text" id="flight" name="flight_or_ship" placeholder="e.g. QF1">
-                    <p class="hint">We use this to track delays, so you're never charged for waiting.</p>
-                  </div>
-
-                  <div class="form-grid full is-hidden" id="return-fields">
-                    <div class="field">
-                      <label for="return-date">Return date</label>
-                      <input type="date" id="return-date" name="return_date">
-                    </div>
-                    <div class="field">
-                      <label for="return-time">Return pickup time</label>
-                      <input type="time" id="return-time" name="return_time">
-                    </div>
-                  </div>
-
-                  <div class="field">
-                    <label for="passengers">Passengers</label>
-                    <input type="number" id="passengers" name="passengers" min="1" max="20" value="2" required>
-                  </div>
-                  <div class="field">
-                    <label for="bags">Large bags / suitcases</label>
-                    <input type="number" id="bags" name="bags" min="0" max="20" value="2">
-                  </div>
-                </div>
-                <datalist id="suburb-list"></datalist>
-              </div>
-
-              <!-- STEP 2: VEHICLE -->
-              <div class="booking-step">
-                <h2><span class="step-num">2</span> Choose your vehicle</h2>
-                <div class="vehicle-options" id="vehicle-options"></div>
-              </div>
-
-              <!-- STEP 3: EXTRAS -->
-              <div class="booking-step">
-                <h2><span class="step-num">3</span> Extras</h2>
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="baby-seats">Baby seats (0–4 yrs) · <span data-extra="babySeat"></span> each</label>
-                    <input type="number" id="baby-seats" name="baby_seats" min="0" max="4" value="0">
-                  </div>
-                  <div class="field">
-                    <label for="booster-seats">Booster seats (4–8 yrs) · <span data-extra="boosterSeat"></span> each</label>
-                    <input type="number" id="booster-seats" name="booster_seats" min="0" max="4" value="0">
-                  </div>
-                  <div class="field">
-                    <label for="extra-stops">Extra stops on the way · <span data-extra="extraStop"></span> each</label>
-                    <input type="number" id="extra-stops" name="extra_stops" min="0" max="3" value="0">
-                  </div>
-                  <div class="field" id="meet-greet-wrap">
-                    <span class="visually-hidden">Meet and greet</span>
-                    <label class="checkbox" style="margin-top:1.8rem">
-                      <input type="checkbox" id="meet-greet" name="meet_and_greet" value="yes">
-                      Meet & greet inside with name sign (<span data-extra="meetGreet"></span>)
-                    </label>
-                  </div>
-                </div>
-              </div>
-
-              <!-- STEP 4: DETAILS -->
-              <div class="booking-step">
-                <h2><span class="step-num">4</span> Your details</h2>
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="name">Full name</label>
-                    <input type="text" id="name" name="name" required autocomplete="name">
-                  </div>
-                  <div class="field">
-                    <label for="phone">Mobile number</label>
-                    <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="04xx xxx xxx or +country code">
-                  </div>
-                  <div class="field full">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required autocomplete="email">
-                  </div>
-                  <div class="field full">
-                    <label for="notes">Notes for the driver (optional)</label>
-                    <textarea id="notes" name="notes" placeholder="e.g. extra luggage, wheelchair, gate code"></textarea>
-                  </div>
-
-                  <fieldset class="field full">
-                    <legend>How would you like to pay?</legend>
-                    <div class="radio-row">
-                      <label class="radio-pill"><input type="radio" name="payment" value="Online (send payment link)" checked><span>Pay online (we'll send a secure link)</span></label>
-                      <label class="radio-pill"><input type="radio" name="payment" value="Pay driver"><span>Pay the driver (card or cash)</span></label>
-                    </div>
-                  </fieldset>
-
-                  <label class="checkbox full">
-                    <input type="checkbox" name="agree_terms" value="yes" required>
-                    I agree to the <a href="terms.html" target="_blank">terms & cancellation policy</a>
-                  </label>
-                </div>
-              </div>
-            </div>
-
-            <!-- PRICE SUMMARY -->
-            <aside class="summary" aria-live="polite">
-              <h2>Your booking</h2>
-              <dl>
-                <div class="summary__row"><dt>Route</dt><dd id="sum-route">—</dd></div>
-                <div class="summary__row"><dt>When</dt><dd id="sum-when">—</dd></div>
-                <div class="summary__row"><dt>Vehicle</dt><dd id="sum-vehicle">—</dd></div>
-              </dl>
-              <dl id="sum-lines"></dl>
-              <div class="summary__total"><span>Total</span><strong id="sum-total">—</strong></div>
-              <button class="btn btn--primary btn--block" type="submit">Send booking request</button>
-              <p class="summary__note" id="sum-note" style="margin-top:0.8rem"></p>
-            </aside>
+      <section class="step">
+        <h2 tabindex="-1">Where and when?</h2>
+        <div class="grid">
+          <fieldset class="full seg"><legend class="sr">One way or return</legend>
+            <label><input type="radio" name="journey" value="one-way" checked><span>One way</span></label>
+            <label><input type="radio" name="journey" value="return"><span>Return, save <b data-price="back" style="margin-left:.3em">5</b>%</span></label>
+          </fieldset>
+          <div class="full ends">
+            <p class="f"><label for="pickup">Pick up from</label><select id="pickup" name="pickup"><!-- build:terminals --><option value="address">Home, hotel or other address</option><optgroup label="Airports"><option value="syd-t1">Sydney Airport T1 International</option><option value="syd-t23">Sydney Airport T2/T3 Domestic</option><option value="wsi">Western Sydney Airport (WSI)</option></optgroup><optgroup label="Cruise terminals"><option value="opc">Circular Quay, Overseas Passenger Terminal</option><option value="white-bay">White Bay Cruise Terminal</option></optgroup>
+<!-- /build:terminals --></select></p>
+            <button class="swap" id="swap" type="button" aria-label="Swap pickup and drop-off"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M7 4 3 8M7 4l4 4M17 20V4M17 20l4-4M17 20l-4-4"/></svg></button>
+            <p class="f"><label for="dropoff">Drop off at</label><select id="dropoff" name="dropoff"><!-- build:terminals --><option value="address">Home, hotel or other address</option><optgroup label="Airports"><option value="syd-t1">Sydney Airport T1 International</option><option value="syd-t23">Sydney Airport T2/T3 Domestic</option><option value="wsi">Western Sydney Airport (WSI)</option></optgroup><optgroup label="Cruise terminals"><option value="opc">Circular Quay, Overseas Passenger Terminal</option><option value="white-bay">White Bay Cruise Terminal</option></optgroup>
+<!-- /build:terminals --></select></p>
           </div>
-        </form>
-      </div>
-    </section>
-  </main>
+          <p class="err full" id="route-error" role="alert" hidden></p>
+          <div class="full grid" id="pickup-address" hidden>
+            <div class="f"><label for="pickup-suburb">Pickup suburb or town</label><input type="text" id="pickup-suburb" name="pickup_suburb" data-suburb autocomplete="off"></div>
+            <div class="f"><label for="pickup-street">Street address or hotel</label><input type="text" id="pickup-street" name="pickup_address" autocomplete="street-address"></div>
+          </div>
+          <div class="full grid" id="dropoff-address" hidden>
+            <div class="f"><label for="dropoff-suburb">Drop-off suburb or town</label><input type="text" id="dropoff-suburb" name="dropoff_suburb" data-suburb autocomplete="off"></div>
+            <div class="f"><label for="dropoff-street">Street address or hotel</label><input type="text" id="dropoff-street" name="dropoff_address" autocomplete="street-address"></div>
+          </div>
+          <div class="full" id="depart-wrap" hidden>
+            <div class="f"><label for="flight-departs">When does your flight leave? (optional)</label><input type="time" id="flight-departs" name="flight_departs"><small>We will work out when to pick you up.</small></div>
+          </div>
+          <div class="full suggest" id="suggest" role="status" hidden><span id="suggest-text"></span><button class="btn quiet" id="suggest-use" type="button">Use this time</button></div>
+          <div class="f"><label for="pickup-date">Date</label><input type="date" id="pickup-date" name="pickup_date"></div>
+          <div class="f"><label for="pickup-time" id="time-label">Pickup time</label><input type="time" id="pickup-time" name="pickup_time" aria-describedby="time-hint"></div>
+          <p class="hint full" id="time-hint" style="margin-top:-.6rem"></p>
+          <div class="f full"><label for="travel" id="travel-label">Flight number</label><input type="text" id="travel" name="flight_or_ship" autocomplete="off"><small>Optional, and you can send it later.</small></div>
+          <div class="full grid" id="return-fields" hidden>
+            <h3 class="full" style="margin:.6rem 0 0">The trip back</h3>
+            <div class="f"><label for="return-date">Return date</label><input type="date" id="return-date" name="return_date"></div>
+            <div class="f"><label for="return-time">Return pickup time</label><input type="time" id="return-time" name="return_time"></div>
+            <div class="f full"><label for="return-travel">Return flight or ship (optional)</label><input type="text" id="return-travel" name="return_flight_or_ship" autocomplete="off"></div>
+          </div>
+          <div class="f"><label for="passengers">People, children included</label><div class="stepper"><button type="button" data-add="-1" aria-label="Fewer">−</button><input type="number" id="passengers" name="passengers" min="1" max="30" value="2" inputmode="numeric"><button type="button" data-add="1" aria-label="More">+</button></div></div>
+          <div class="f"><label for="bags">Large bags</label><div class="stepper"><button type="button" data-add="-1" aria-label="Fewer">−</button><input type="number" id="bags" name="bags" min="0" max="30" value="2" inputmode="numeric"><button type="button" data-add="1" aria-label="More">+</button></div></div>
+        </div>
+        <div class="moves"><button class="btn" type="button" data-next>Choose a vehicle</button></div>
+      </section>
 
-  <div id="site-footer"></div>
+      <section class="step" hidden>
+        <h2 tabindex="-1">Which vehicle?</h2>
+        <fieldset><legend class="sr">Vehicle</legend><div class="choices" data-render="vehicleChoices"><!-- build:vehicleChoices -->
+<label class="choice" for="v-sedan">
+  <input type="radio" name="vehicle" id="v-sedan" value="Sedan" data-id="sedan" checked>
+  <img src="images/vehicles/sedan.svg" alt="" width="200" height="80">
+  <span class="choice-name">Sedan</span>
+  <span class="choice-info">3 people, 3 large bags</span>
+  <span class="choice-info">Toyota Camry or similar</span>
+  <strong class="choice-price"></strong>
+</label>
+<label class="choice" for="v-suv">
+  <input type="radio" name="vehicle" id="v-suv" value="SUV" data-id="suv">
+  <img src="images/vehicles/suv.svg" alt="" width="200" height="80">
+  <span class="choice-name">SUV</span>
+  <span class="choice-info">4 people, 4 large bags</span>
+  <span class="choice-info">Toyota Kluger or similar</span>
+  <strong class="choice-price"></strong>
+</label>
+<label class="choice" for="v-people">
+  <input type="radio" name="vehicle" id="v-people" value="People mover" data-id="people">
+  <img src="images/vehicles/people.svg" alt="" width="200" height="80">
+  <span class="choice-name">People mover</span>
+  <span class="choice-info">7 people, 7 large bags</span>
+  <span class="choice-info">Kia Carnival or similar</span>
+  <strong class="choice-price"></strong>
+</label>
+<label class="choice" for="v-minibus">
+  <input type="radio" name="vehicle" id="v-minibus" value="Minibus" data-id="minibus">
+  <img src="images/vehicles/minibus.svg" alt="" width="200" height="80">
+  <span class="choice-name">Minibus</span>
+  <span class="choice-info">11 people, 11 large bags</span>
+  <span class="choice-info">Toyota HiAce Commuter or similar</span>
+  <strong class="choice-price"></strong>
+</label>
+<label class="choice" for="v-luxury">
+  <input type="radio" name="vehicle" id="v-luxury" value="Luxury sedan" data-id="luxury">
+  <img src="images/vehicles/luxury.svg" alt="" width="200" height="80">
+  <span class="choice-name">Luxury sedan</span>
+  <span class="choice-info">3 people, 3 large bags</span>
+  <span class="choice-info">Mercedes-Benz E-Class or similar</span>
+  <strong class="choice-price"></strong>
+</label>
+<!-- /build:vehicleChoices --></div></fieldset>
+        <p class="note" id="too-big" tabindex="-1" style="margin-top:1rem" hidden>Your group needs more than one vehicle. Call <a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a> and we will put a price together.</p>
+        <h3>Anything extra?</h3>
+        <div class="grid">
+          <div class="f"><label for="baby-seats">Baby seats, <span data-extra="babySeat">$15</span> each</label><div class="stepper"><button type="button" data-add="-1" aria-label="Fewer">−</button><input type="number" id="baby-seats" name="baby_seats" min="0" max="4" value="0" inputmode="numeric"><button type="button" data-add="1" aria-label="More">+</button></div></div>
+          <div class="f"><label for="booster-seats">Booster seats, <span data-extra="boosterSeat">$10</span> each</label><div class="stepper"><button type="button" data-add="-1" aria-label="Fewer">−</button><input type="number" id="booster-seats" name="booster_seats" min="0" max="4" value="0" inputmode="numeric"><button type="button" data-add="1" aria-label="More">+</button></div></div>
+          <div class="f"><label for="extra-stops">Extra stops, <span data-extra="extraStop">$15</span> each</label><div class="stepper"><button type="button" data-add="-1" aria-label="Fewer">−</button><input type="number" id="extra-stops" name="extra_stops" min="0" max="4" value="0" inputmode="numeric"><button type="button" data-add="1" aria-label="More">+</button></div></div>
+          <div class="f" id="meet-wrap"><span class="label">Meet and greet</span><label class="check" for="meet"><input type="checkbox" id="meet" name="meet_and_greet" value="yes"><span>Driver waits inside with your name on a sign, <span data-extra="meetGreet">$20</span></span></label></div>
+        </div>
+        <p class="hint" style="margin-top:1rem">Seats and stops are charged for each trip, so twice for a return.</p>
+        <div class="moves"><button class="btn quiet" type="button" data-back>Back</button><button class="btn" type="button" data-next>Add your details</button></div>
+      </section>
+
+      <section class="step" hidden>
+        <h2 tabindex="-1">Who are we picking up?</h2>
+        <div class="grid">
+          <div class="f"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name"></div>
+          <div class="f"><label for="phone">Mobile that works in Australia</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="0400 000 000 or +64…"></div>
+          <div class="f full"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email"></div>
+          <div class="f full"><label for="notes">Anything the driver should know? (optional)</label><textarea id="notes" name="notes" rows="3"></textarea></div>
+          <fieldset class="full"><legend>How would you like to pay?</legend>
+            <label class="check" style="margin-top:.7rem"><input type="radio" name="payment" value="Payment link" checked><span>By card, with a secure link we send once the car is confirmed</span></label>
+            <label class="check" style="margin-top:.7rem"><input type="radio" name="payment" value="Pay the driver"><span>To the driver on the day, by card or cash</span></label>
+          </fieldset>
+          <div class="full check-wrap"><label class="check" for="agree"><input type="checkbox" id="agree" name="agree" value="yes"><span>I agree to the <a href="terms.html" target="_blank">terms</a>, including free cancellation up to <span data-site="cancelHours">24</span> hours before pickup.</span></label></div>
+        </div>
+        <div class="moves"><button class="btn quiet" type="button" data-back>Back</button><button class="btn" type="submit">Send booking request</button></div>
+      </section>
+    </form>
+  </div>
+
+  <aside class="sum" aria-label="Your trip and price">
+    <h2 id="s-route">Your trip</h2>
+    <p id="s-when"></p>
+    <dl id="s-lines"></dl>
+    <div class="total"><span>Total</span><strong id="s-total" aria-live="polite">–</strong></div>
+    <p id="s-note"></p>
+  </aside>
+</div>
+<div class="paybar"><div><span>Total</span><strong id="b-total">–</strong></div><button class="btn" id="b-next" type="submit" form="booking">Continue</button></div>
+</main>
+<!-- build:footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <a class="brand" href="index.html"><img src="images/favicon.svg" alt="" width="36" height="36"><span data-site="name">Harbourline Transfers</span></a>
+      <p>Booked cars between Sydney's airports, its cruise ships and wherever you are staying.</p>
+      <p><a data-link="tel" href="tel:+61491570006"><span data-site="phoneDisplay">0491 570 006</span></a><br><a data-link="mail" href="mailto:bookings@example.com.au"><span data-site="email">bookings@example.com.au</span></a><br><span data-site="hours">24 hours, 7 days</span></p>
+    </div>
+    <nav aria-label="Popular trips">
+      <h2>From the airport to</h2>
+      <ul class="foot-routes"><li><a href="airport-to-sydney-cbd.html">Sydney CBD</a></li><li><a href="airport-to-bondi-beach.html">Bondi Beach</a></li><li><a href="airport-to-manly.html">Manly</a></li><li><a href="airport-to-parramatta.html">Parramatta</a></li><li><a href="airport-to-castle-hill.html">Castle Hill</a></li><li><a href="airport-to-hornsby.html">Hornsby</a></li><li><a href="airport-to-cronulla.html">Cronulla</a></li><li><a href="airport-to-liverpool.html">Liverpool</a></li><li><a href="airport-to-campbelltown.html">Campbelltown</a></li><li><a href="airport-to-camden.html">Camden</a></li><li><a href="airport-to-penrith.html">Penrith</a></li><li><a href="airport-to-richmond.html">Richmond</a></li><li><a href="airport-to-katoomba.html">Katoomba</a></li><li><a href="airport-to-gosford.html">Gosford</a></li><li><a href="airport-to-wollongong.html">Wollongong</a></li><li><a href="airport-to-newcastle.html">Newcastle</a></li><li><a href="airport-to-pokolbin.html">Hunter Valley</a></li><li><a href="airport-to-nelson-bay.html">Nelson Bay</a></li></ul>
+    </nav>
+    <nav aria-label="More pages">
+      <h2>More</h2>
+      <ul><li><a href="airport-transfers.html">Airports</a></li><li><a href="cruise-transfers.html">Cruise</a></li><li><a href="service-areas.html">Areas and prices</a></li><li><a href="fleet.html">Vehicles</a></li><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="terms.html">Terms</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+    </nav>
+  </div>
+  <p class="wrap legal">© <span data-year>2026</span> <span data-site="name">Harbourline Transfers</span><span data-legal="abn"></span><span data-legal="authorisation"></span></p>
+</footer>
+<!-- /build:footer -->
 </body>
 </html>
